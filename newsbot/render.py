@@ -165,12 +165,15 @@ def _word(w: dict) -> str:
             f'<div class="mean">{escape(w["ko"])}</div><div class="col">{col}</div></div>')
 
 
-def _toeic_panel(v: dict) -> str:
+def _toeic_panel(v: dict, vocab_url: str = "") -> str:
     pct = round(100 * (v["day"] - 1) / v["total_days"])
     rnd = f" · {v['round']}회독" if v["round"] > 1 else ""
     out = [f'<div class="prog"><b>Day {v["day"]} / {v["total_days"]} · {escape(v["theme"])}</b>'
            f'<div class="meta">토익 900 과정{rnd} · 지금까지 {v["learned"]}단어</div>'
            f'<div class="bar"><i style="width:{pct}%"></i></div></div>']
+    if vocab_url:
+        out.append(f'<div class="links" style="margin:0 0 14px"><a href="{escape(vocab_url)}">'
+                   '📚 지난 일차 복습 · 🎯 랜덤 모의고사 →</a></div>')
     out.append(f'<section class="nw"><h2>🎧 LC {len(v["lc"])} — 🔊로 먼저 듣고 뜻 떠올리기</h2>'
                '<div class="tools"><button data-mask>뜻 가리고 테스트</button></div>'
                + "".join(_word(w) for w in v["lc"]) + '</section>')
@@ -222,7 +225,8 @@ SCRIPT = """<script>
 
 
 def report_html(cfg: dict, now: datetime, stories: dict[str, list[Story]], terms: list[dict], stats: dict,
-                vocab: dict | None = None) -> str:
+                vocab: dict | None = None, archive_url: str = "archive.html", vocab_url: str = "") -> str:
+    """archive_url: 여러 사용자 모드에서는 /r/<slug>/archive 처럼 개인 주소를 넘긴다."""
     cats = [c for c in cfg["categories"] if stories.get(c["id"])]
     total = sum(len(stories[c["id"]]) for c in cats)
     minutes = max(2, round((total * 45 + len(terms) * 20) / 60))
@@ -261,8 +265,8 @@ def report_html(cfg: dict, now: datetime, stories: dict[str, list[Story]], terms
         f'{"<p>결과가 없거나 실패한 소스</p><table>" + rows + "</table>" if rows else ""}'
         f'<p>생성 {now:%Y-%m-%d %H:%M} KST</p></details></div>')
     if vocab:
-        out.append(f'<div id="p-toeic" hidden>{_toeic_panel(vocab)}</div>')
-    out.append('<div class="links"><a href="archive.html">지난 리포트 보기</a></div></div>'
+        out.append(f'<div id="p-toeic" hidden>{_toeic_panel(vocab, vocab_url)}</div>')
+    out.append(f'<div class="links"><a href="{escape(archive_url)}">지난 리포트 보기</a></div></div>'
                + (SCRIPT if vocab else "") + '</body></html>')
     return "".join(out)
 

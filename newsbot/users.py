@@ -26,6 +26,7 @@ class User:
     keywords: list[str]
     persona: str
     toeic: bool
+    paused: bool
     word_day: int
     term_cursor: int
     last_sent: str | None
@@ -67,7 +68,8 @@ def fetch_users(history_days: int, today: date) -> list[User]:
             id=row["id"], nickname=row.get("nickname") or "", refresh_token=row["refresh_token"], slug=row["slug"],
             categories=prefs.get("categories") or ["current"], major=prefs.get("major") or "",
             keywords=prefs.get("keywords") or [], persona=prefs.get("persona") or "jobseeker",
-            toeic=bool(prefs.get("toeic", True)), word_day=prog.get("word_day") or 0,
+            toeic=bool(prefs.get("toeic", True)), paused=bool(prefs.get("paused", False)),
+            word_day=prog.get("word_day") or 0,
             term_cursor=prog.get("term_cursor") or 0, last_sent=prog.get("last_sent"),
         ))
 

@@ -60,7 +60,8 @@ def build_for(user: User, cfg: dict, clusters: list[Cluster], now: datetime) -> 
     stats = {"articles": 0, "clusters": len(clusters),
              "shortlisted": sum(len(v) for v in shortlists.values()), "enriched": 0,
              "errors": [f"요약: {error}"] if error else [], "sources": []}
-    html = report_html(cfg, now, by_cat, terms, stats, words)
+    html = report_html(cfg, now, by_cat, terms, stats, words,
+                       archive_url=f"/r/{user.slug}/archive", vocab_url=f"/w/{user.slug}")
     text = kakao_text(cfg, now, by_cat, terms, words)
     return html, text, [s.lead_title for s in stories], next_cursor, next_word_day
 
@@ -73,8 +74,10 @@ def run_all(cfg: dict, force: bool = False) -> None:
         raise SystemExit("SITE_URL(가입·리포트 사이트 주소)이 필요합니다")
 
     people = users_mod.fetch_users(cfg["report"]["history_days"], today)
-    todo = [u for u in people if force or u.last_sent != today.isoformat()]
-    print(f"[1] 구독자 {len(people)}명 중 오늘 보낼 사람 {len(todo)}명", flush=True)
+    paused = [u for u in people if u.paused]
+    todo = [u for u in people if not u.paused and (force or u.last_sent != today.isoformat())]
+    print(f"[1] 구독자 {len(people)}명 중 오늘 보낼 사람 {len(todo)}명"
+          + (f" (알림 중지 {len(paused)}명)" if paused else ""), flush=True)
     if not todo:
         return
 
