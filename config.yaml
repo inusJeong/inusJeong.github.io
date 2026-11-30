@@ -52,8 +52,11 @@ report:
 
 # 3) AI 요약 (Google Gemini API 무료 등급)
 llm:
-  model: gemini-3.5-flash              # 무료 한도: 하루 약 20회 (평소 사용량 5회)
-  fallback_model: gemini-3.5-flash-lite # 위 모델 한도가 차면 자동으로 이 모델 사용 (한도 별도)
+  provider: claude                     # claude | gemini  (클로드 키가 없으면 자동으로 gemini)
+  claude_model: claude-sonnet-5        # 클로드로 요약할 때 쓰는 모델
+  effort: medium                       # 클로드 사고 깊이 (low | medium | high)
+  model: gemini-3.5-flash              # 아래는 Gemini 설정 (클로드 실패 시 대비)
+  fallback_model: gemini-3.5-flash-lite
 
 # 4) 발송
 kakao:

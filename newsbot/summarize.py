@@ -199,6 +199,25 @@ class UserPicks(BaseModel):
     picks: list[UserPick]
 
 
+def _picks_to_stories(parsed: UserPicks, flat: list, cats: dict) -> list[Story]:
+    """고른 후보 번호를 실제 이슈로 되돌린다. 중복·개수 초과는 여기서 막는다."""
+    stories, used, per_cat = [], set(), {}
+    for p in parsed.picks:
+        if not 1 <= p.candidate <= len(flat):
+            continue
+        cid, cl = flat[p.candidate - 1]
+        if cid not in cats or cl.id in used or per_cat.get(cid, 0) >= cats[cid]["pick"]:
+            continue
+        used.add(cl.id)
+        per_cat[cid] = per_cat.get(cid, 0) + 1
+        stories.append(Story(category=cid, headline=p.headline, short=p.short, what=p.what,
+                             points=p.points[:3], why=p.why, url=cl.lead.url, sources=cl.sources,
+                             lead_title=cl.lead.title))
+    if not stories:
+        raise RuntimeError("고른 이슈가 없습니다")
+    return stories
+
+
 def why_for(cat: dict, user) -> str:
     """'왜 중요한가' 관점. 전공·취업은 그 사용자의 전공을 기준으로 바꾼다
     (config.yaml의 문구는 운영자 본인 기준이라 그대로 쓰면 안 된다)."""
@@ -210,6 +229,29 @@ def why_for(cat: dict, user) -> str:
         field = f"{major} 분야 " if major else ""
         return f"{field}지원자의 취업 준비에 어떤 의미인지(지원할 만한 직무·일정, 채용 시장 흐름의 시사점)."
     return cat.get("why", DEFAULT_WHY).strip()
+
+
+def _claude_picks(cfg: dict, system: str, user_prompt: str) -> UserPicks:
+    """클로드로 요약. Max 플랜의 월 API 크레딧이 연결돼 있으면 거기서 차감된다."""
+    import anthropic
+
+    client = anthropic.Anthropic(api_key=env("ANTHROPIC_API_KEY"), max_retries=3)
+    res = client.messages.parse(
+        model=cfg["llm"].get("claude_model", "claude-sonnet-5"),
+        max_tokens=16000,          # 카테고리 5개를 한 번에 요약하면 8000으로는 잘린다
+        system=system,
+        messages=[{"role": "user", "content": user_prompt}],
+        output_format=UserPicks,
+        output_config={"effort": cfg["llm"].get("effort", "medium")},
+    )
+    if res.stop_reason == "refusal" or res.parsed_output is None:
+        raise RuntimeError(f"클로드 요약 실패 (stop_reason={res.stop_reason})")
+    return res.parsed_output
+
+
+def use_claude(cfg: dict) -> bool:
+    """provider가 claude이고 키가 있을 때만. 키가 없으면 조용히 Gemini로 돌아간다."""
+    return cfg["llm"].get("provider") == "claude" and bool(env("ANTHROPIC_API_KEY"))
 
 
 def summarize_user(cfg: dict, shortlists: dict[str, list[Cluster]], user) -> tuple[list[Story], str]:
@@ -238,19 +280,28 @@ def summarize_user(cfg: dict, shortlists: dict[str, list[Cluster]], user) -> tup
             out.extend(fallback(cat, shortlists[cid]))
         return out
 
+    user_prompt = "후보 이슈:\n\n" + "\n\n".join(blocks)
+
+    if use_claude(cfg):
+        try:
+            return _picks_to_stories(_claude_picks(cfg, system, user_prompt), flat, cats), ""
+        except Exception as exc:              # 크레딧 소진·장애 → Gemini로 이어서 시도
+            last_error = f"클로드: {str(exc)[:90]} → Gemini로 전환"
+    else:
+        last_error = ""
+
     if not env("GEMINI_API_KEY"):
-        return fallback_stories(), "GEMINI_API_KEY 없음"
+        return fallback_stories(), last_error or "GEMINI_API_KEY 없음"
 
     client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=types.HttpOptions(
         retry_options=types.HttpRetryOptions(attempts=4, initial_delay=8, max_delay=45,
                                              http_status_codes=[429, 500, 502, 503, 504])))
     models = model_chain(cfg)
-    last_error = ""
     for i, model in enumerate(models):
         try:
             response = client.models.generate_content(
                 model=model,
-                contents="후보 이슈:\n\n" + "\n\n".join(blocks),
+                contents=user_prompt,
                 config=types.GenerateContentConfig(
                     system_instruction=system,
                     response_mime_type="application/json",
@@ -262,22 +313,7 @@ def summarize_user(cfg: dict, shortlists: dict[str, list[Cluster]], user) -> tup
             if not isinstance(parsed, UserPicks):
                 raise RuntimeError(f"응답 형식 오류 ({response.candidates[0].finish_reason if response.candidates else '응답 없음'})")
 
-            stories, used, per_cat = [], set(), {}
-            for p in parsed.picks:
-                if not 1 <= p.candidate <= len(flat):
-                    continue
-                cid, cl = flat[p.candidate - 1]
-                limit = cats[cid]["pick"]
-                if cl.id in used or per_cat.get(cid, 0) >= limit:
-                    continue
-                used.add(cl.id)
-                per_cat[cid] = per_cat.get(cid, 0) + 1
-                stories.append(Story(category=cid, headline=p.headline, short=p.short, what=p.what,
-                                     points=p.points[:3], why=p.why, url=cl.lead.url, sources=cl.sources,
-                                     lead_title=cl.lead.title))
-            if not stories:
-                raise RuntimeError("고른 이슈가 없습니다")
-            return stories, ""
+            return _picks_to_stories(parsed, flat, cats), ""
         except genai_errors.APIError as exc:
             last_error = str(exc)[:120]
             if exc.code not in RETRY_ELSEWHERE or i == len(models) - 1:
