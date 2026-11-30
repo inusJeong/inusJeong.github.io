@@ -10,7 +10,7 @@ from __future__ import annotations
 import copy
 from datetime import datetime
 
-from . import glossary, kakao, users as users_mod, vocab
+from . import extra, glossary, kakao, users as users_mod, vocab
 from .cluster import cluster_articles
 from .collect import collect
 from .config import env
@@ -42,8 +42,8 @@ def expand_queries(cfg: dict, people: list[User]) -> dict:
     return cfg
 
 
-def build_for(user: User, cfg: dict, clusters: list[Cluster], now: datetime) -> tuple[str, str, list[str], int, int]:
-    """(리포트 HTML, 카톡 문구, 실은 이슈 제목들, 다음 용어 순번, 다음 토익 진도)"""
+def build_for(user: User, cfg: dict, clusters: list[Cluster], now: datetime) -> tuple[str, str, list[str], dict]:
+    """(리포트 HTML, 카톡 문구, 실은 이슈 제목들, 다음 진도)"""
     interests = {t: 3.0 for t in user.interest_terms()}
     shortlists = shortlist(clusters, cfg, now, user.recent_titles, interests, only=user.categories)
     stories, error = summarize_user(cfg, shortlists, user)
@@ -56,14 +56,21 @@ def build_for(user: User, cfg: dict, clusters: list[Cluster], now: datetime) -> 
     words, next_word_day = (None, user.word_day)
     if user.toeic:
         words, next_word_day = vocab.todays_vocab(user.word_day)
+    bible = extra.todays_bible(user.bible_day) if user.bible else None
+    talk = extra.todays_talk(user.talk_day) if user.talk else None
+    nxt = {"term_cursor": next_cursor, "word_day": next_word_day,
+           "bible_day": user.bible_day + (1 if user.bible else 0),
+           "talk_day": user.talk_day + (1 if user.talk else 0)}
 
     stats = {"articles": 0, "clusters": len(clusters),
              "shortlisted": sum(len(v) for v in shortlists.values()), "enriched": 0,
              "errors": [f"요약: {error}"] if error else [], "sources": []}
     html = report_html(cfg, now, by_cat, terms, stats, words,
-                       archive_url=f"/r/{user.slug}/archive", vocab_url=f"/w/{user.slug}")
-    text = kakao_text(cfg, now, by_cat, terms, words)
-    return html, text, [s.lead_title for s in stories], next_cursor, next_word_day
+                       archive_url=f"/r/{user.slug}/archive", vocab_url=f"/w/{user.slug}",
+                       bible=bible, talk=talk,
+                       bible_url=f"/b/{user.slug}", talk_url=f"/t/{user.slug}")
+    text = kakao_text(cfg, now, by_cat, terms, words, bible, talk)
+    return html, text, [s.lead_title for s in stories], nxt
 
 
 def run_all(cfg: dict, force: bool = False) -> None:
@@ -100,13 +107,14 @@ def run_all(cfg: dict, force: bool = False) -> None:
     ok = 0
     for u in todo:
         try:
-            html, text, titles, next_cursor, next_word_day = build_for(u, cfg_expanded, clusters, now)
+            html, text, titles, nxt = build_for(u, cfg_expanded, clusters, now)
             users_mod.save_report(u.id, today, html, titles, sent=False)
             new_token = kakao.send_text(text, f"{site}/r/{u.slug}", cfg["kakao"]["button_title"], u.refresh_token)
             if new_token:
                 users_mod.save_refresh_token(u.id, new_token)
             users_mod.save_report(u.id, today, html, titles, sent=True)
-            users_mod.save_progress(u.id, next_word_day, next_cursor, today)
+            users_mod.save_progress(u.id, nxt["word_day"], nxt["term_cursor"], today,
+                                    nxt["bible_day"], nxt["talk_day"])
             ok += 1
             print(f"  ✅ {u.label}: 이슈 {len(titles)}개 발송", flush=True)
         except Exception as exc:

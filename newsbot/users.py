@@ -26,8 +26,12 @@ class User:
     keywords: list[str]
     persona: str
     toeic: bool
+    bible: bool
+    talk: bool
     paused: bool
     word_day: int
+    bible_day: int
+    talk_day: int
     term_cursor: int
     last_sent: str | None
     recent_titles: list[str] = field(default_factory=list)
@@ -68,8 +72,10 @@ def fetch_users(history_days: int, today: date) -> list[User]:
             id=row["id"], nickname=row.get("nickname") or "", refresh_token=row["refresh_token"], slug=row["slug"],
             categories=prefs.get("categories") or ["current"], major=prefs.get("major") or "",
             keywords=prefs.get("keywords") or [], persona=prefs.get("persona") or "jobseeker",
-            toeic=bool(prefs.get("toeic", True)), paused=bool(prefs.get("paused", False)),
-            word_day=prog.get("word_day") or 0,
+            toeic=bool(prefs.get("toeic", True)), bible=bool(prefs.get("bible", False)),
+            talk=bool(prefs.get("talk", False)), paused=bool(prefs.get("paused", False)),
+            word_day=prog.get("word_day") or 0, bible_day=prog.get("bible_day") or 0,
+            talk_day=prog.get("talk_day") or 0,
             term_cursor=prog.get("term_cursor") or 0, last_sent=prog.get("last_sent"),
         ))
 
@@ -95,11 +101,12 @@ def save_report(user_id: str, day: date, html: str, titles: list[str], sent: boo
         timeout=TIMEOUT).raise_for_status()
 
 
-def save_progress(user_id: str, word_day: int, term_cursor: int, last_sent: date) -> None:
+def save_progress(user_id: str, word_day: int, term_cursor: int, last_sent: date,
+                  bible_day: int = 0, talk_day: int = 0) -> None:
     requests.post(
         _url("progress"), headers={**_headers(), "Prefer": "resolution=merge-duplicates"},
         json={"user_id": user_id, "word_day": word_day, "term_cursor": term_cursor,
-              "last_sent": last_sent.isoformat()},
+              "bible_day": bible_day, "talk_day": talk_day, "last_sent": last_sent.isoformat()},
         timeout=TIMEOUT).raise_for_status()
 
 

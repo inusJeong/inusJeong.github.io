@@ -1,0 +1,2770 @@
+{
+ "about": "영어 회화 30일 과정 · 패턴 1 + 말하기 연습 3 + 상황 대화 + 덩어리 표현 5 + 팁",
+ "days": [
+  {
+   "day": 1,
+   "theme": "자기소개",
+   "track": "일상",
+   "pattern": {
+    "form": "I'm ~ing these days",
+    "ko": "요즘 ~하고 있어요",
+    "note": "\"무슨 일 하세요?\"에 단답으로 끝내지 말고 진행형으로 답하면 대화가 이어집니다."
+   },
+   "examples": [
+    {
+     "en": "I'm studying industrial engineering these days.",
+     "ko": "요즘 산업공학 공부하고 있어요."
+    },
+    {
+     "en": "I'm job hunting these days.",
+     "ko": "요즘 취업 준비 중이에요."
+    },
+    {
+     "en": "I'm learning English these days.",
+     "ko": "요즘 영어 배우고 있어요."
+    },
+    {
+     "en": "I'm working part-time at a cafe these days.",
+     "ko": "요즘 카페에서 아르바이트해요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "요즘 운동하고 있어요.",
+     "en": "I'm working out these days."
+    },
+    {
+     "ko": "요즘 책을 많이 읽고 있어요.",
+     "en": "I'm reading a lot these days."
+    },
+    {
+     "ko": "요즘 새 프로젝트를 하고 있어요.",
+     "en": "I'm working on a new project these days."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hi, I don't think we've met. I'm Minsu.",
+     "ko": "안녕하세요, 처음 뵙는 것 같아요. 민수예요."
+    },
+    {
+     "who": "B",
+     "en": "Nice to meet you, Minsu. I'm Sarah. What do you do?",
+     "ko": "반가워요, 민수 씨. 저는 사라예요. 무슨 일 하세요?"
+    },
+    {
+     "who": "A",
+     "en": "I'm a student. I'm studying industrial engineering these days.",
+     "ko": "학생이에요. 요즘 산업공학 공부하고 있어요."
+    },
+    {
+     "who": "B",
+     "en": "Oh, that sounds interesting. How do you like it?",
+     "ko": "오, 재밌겠네요. 어때요?"
+    },
+    {
+     "who": "A",
+     "en": "I love it. It's a lot of work, though.",
+     "ko": "좋아요. 할 건 많지만요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Nice to meet you.",
+     "ko": "만나서 반갑습니다."
+    },
+    {
+     "en": "What do you do?",
+     "ko": "무슨 일 하세요?"
+    },
+    {
+     "en": "How do you like it?",
+     "ko": "그거 어때요? (마음에 드세요?)"
+    },
+    {
+     "en": "I'm originally from Gumi.",
+     "ko": "원래 구미 출신이에요."
+    },
+    {
+     "en": "Sorry, what was your name again?",
+     "ko": "죄송한데 성함이 어떻게 되셨죠?"
+    }
+   ],
+   "tip": {
+    "title": "이름 못 들었을 때",
+    "body": "다시 묻는 게 훨씬 자연스럽습니다. \"Sorry, what was your name again?\" 처음부터 못 들었어도 again을 붙이는 게 관용 표현이에요."
+   }
+  },
+  {
+   "day": 2,
+   "theme": "날씨·주말 스몰톡",
+   "track": "일상",
+   "pattern": {
+    "form": "How was your ~?",
+    "ko": "~는 어땠어요?",
+    "note": "스몰톡의 기본. 주말, 휴가, 하루 등 무엇에든 붙입니다."
+   },
+   "examples": [
+    {
+     "en": "How was your weekend?",
+     "ko": "주말 어땠어요?"
+    },
+    {
+     "en": "How was your trip?",
+     "ko": "여행 어땠어요?"
+    },
+    {
+     "en": "How was your day?",
+     "ko": "오늘 하루 어땠어요?"
+    },
+    {
+     "en": "How was the movie?",
+     "ko": "그 영화 어땠어요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "시험 어땠어요?",
+     "en": "How was your exam?"
+    },
+    {
+     "ko": "면접 어땠어요?",
+     "en": "How was your interview?"
+    },
+    {
+     "ko": "연휴 어땠어요?",
+     "en": "How was your holiday?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Morning! How was your weekend?",
+     "ko": "좋은 아침! 주말 어땠어요?"
+    },
+    {
+     "who": "B",
+     "en": "Pretty good. I just stayed home and rested. How about you?",
+     "ko": "괜찮았어요. 집에서 쉬었어요. 그쪽은요?"
+    },
+    {
+     "who": "A",
+     "en": "I went hiking. The weather was perfect.",
+     "ko": "등산 갔어요. 날씨가 완벽했어요."
+    },
+    {
+     "who": "B",
+     "en": "Nice. It's supposed to rain this weekend, though.",
+     "ko": "좋네요. 근데 이번 주말엔 비 온대요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "How about you?",
+     "ko": "그쪽은요?"
+    },
+    {
+     "en": "Pretty good.",
+     "ko": "꽤 괜찮았어요."
+    },
+    {
+     "en": "It's supposed to rain.",
+     "ko": "비 온대요."
+    },
+    {
+     "en": "Not much, really.",
+     "ko": "별일 없었어요."
+    },
+    {
+     "en": "Same here.",
+     "ko": "저도 그래요."
+    }
+   ],
+   "tip": {
+    "title": "How about you? 를 꼭 붙이세요",
+    "body": "대답만 하고 끝내면 대화가 끊깁니다. 짧게 답한 뒤 \"How about you?\"로 넘기면 스몰톡이 자연스럽게 이어집니다."
+   }
+  },
+  {
+   "day": 3,
+   "theme": "안부·근황",
+   "track": "일상",
+   "pattern": {
+    "form": "I've been ~ing",
+    "ko": "(요즘 계속) ~하고 있었어요",
+    "note": "오랜만에 만난 사람에게 그동안의 근황을 말할 때 씁니다."
+   },
+   "examples": [
+    {
+     "en": "I've been working a lot lately.",
+     "ko": "요즘 일이 많았어요."
+    },
+    {
+     "en": "I've been meaning to call you.",
+     "ko": "연락하려고 했었어요."
+    },
+    {
+     "en": "I've been feeling a bit tired.",
+     "ko": "좀 피곤했어요."
+    },
+    {
+     "en": "I've been busy with school.",
+     "ko": "학교 일로 바빴어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "요즘 계속 운동하고 있었어요.",
+     "en": "I've been working out a lot lately."
+    },
+    {
+     "ko": "그 책 읽으려고 했었어요.",
+     "en": "I've been meaning to read that book."
+    },
+    {
+     "ko": "요즘 스트레스를 좀 받았어요.",
+     "en": "I've been a little stressed lately."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Long time no see! What have you been up to?",
+     "ko": "오랜만이에요! 어떻게 지냈어요?"
+    },
+    {
+     "who": "B",
+     "en": "Not much. I've been busy with school. You?",
+     "ko": "별일 없어요. 학교 일로 바빴어요. 그쪽은요?"
+    },
+    {
+     "who": "A",
+     "en": "Same old. I've been meaning to catch up with you.",
+     "ko": "늘 똑같죠. 한번 보려고 했었어요."
+    },
+    {
+     "who": "B",
+     "en": "Let's grab coffee sometime this week.",
+     "ko": "이번 주에 커피 한잔해요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Long time no see.",
+     "ko": "오랜만이에요."
+    },
+    {
+     "en": "What have you been up to?",
+     "ko": "어떻게 지냈어요?"
+    },
+    {
+     "en": "Same old.",
+     "ko": "늘 똑같죠."
+    },
+    {
+     "en": "Let's grab coffee sometime.",
+     "ko": "언제 커피 한잔해요."
+    },
+    {
+     "en": "It's been a while.",
+     "ko": "오랜만이네요."
+    }
+   ],
+   "tip": {
+    "title": "\"How are you?\"만 쓰지 마세요",
+    "body": "\"What have you been up to?\"가 훨씬 자연스러운 안부입니다. 답도 \"Fine thank you, and you?\" 대신 \"Not much\" 또는 \"Pretty busy\"로 짧게."
+   }
+  },
+  {
+   "day": 4,
+   "theme": "약속 잡기",
+   "track": "일상",
+   "pattern": {
+    "form": "Are you free ~?",
+    "ko": "~에 시간 돼요?",
+    "note": "약속 잡을 때 가장 쉽고 자주 쓰는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "Are you free this Friday?",
+     "ko": "이번 금요일에 시간 돼요?"
+    },
+    {
+     "en": "Are you free around 7?",
+     "ko": "7시쯤 시간 돼요?"
+    },
+    {
+     "en": "Are you free for lunch tomorrow?",
+     "ko": "내일 점심 시간 돼요?"
+    },
+    {
+     "en": "Are you free sometime next week?",
+     "ko": "다음 주 중에 시간 돼요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "오늘 저녁에 시간 돼요?",
+     "en": "Are you free tonight?"
+    },
+    {
+     "ko": "주말에 시간 돼요?",
+     "en": "Are you free this weekend?"
+    },
+    {
+     "ko": "잠깐 시간 돼요?",
+     "en": "Are you free for a minute?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Are you free this Saturday?",
+     "ko": "이번 토요일에 시간 돼요?"
+    },
+    {
+     "who": "B",
+     "en": "Saturday... Let me check. What time were you thinking?",
+     "ko": "토요일이요... 확인해 볼게요. 몇 시 생각하세요?"
+    },
+    {
+     "who": "A",
+     "en": "How about 2 in the afternoon?",
+     "ko": "오후 2시 어때요?"
+    },
+    {
+     "who": "B",
+     "en": "That works for me. Where should we meet?",
+     "ko": "괜찮아요. 어디서 볼까요?"
+    },
+    {
+     "who": "A",
+     "en": "Let's meet at the station.",
+     "ko": "역에서 만나요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "What time were you thinking?",
+     "ko": "몇 시 생각하세요?"
+    },
+    {
+     "en": "That works for me.",
+     "ko": "저는 괜찮아요."
+    },
+    {
+     "en": "Let me check my schedule.",
+     "ko": "일정 좀 확인해 볼게요."
+    },
+    {
+     "en": "Something came up.",
+     "ko": "일이 좀 생겼어요."
+    },
+    {
+     "en": "Can we push it back an hour?",
+     "ko": "한 시간만 미룰 수 있을까요?"
+    }
+   ],
+   "tip": {
+    "title": "거절할 땐 이유부터",
+    "body": "\"No\"라고 바로 말하기보다 \"I'd love to, but I have plans.\"처럼 아쉬움 + 이유 순으로 말하면 부드럽습니다."
+   }
+  },
+  {
+   "day": 5,
+   "theme": "길 묻기·교통",
+   "track": "일상",
+   "pattern": {
+    "form": "Could you tell me how to get to ~?",
+    "ko": "~에 어떻게 가는지 알려주시겠어요?",
+    "note": "Where is ~? 보다 정중하고 자연스럽습니다."
+   },
+   "examples": [
+    {
+     "en": "Could you tell me how to get to the station?",
+     "ko": "역에 어떻게 가는지 알려주시겠어요?"
+    },
+    {
+     "en": "Could you tell me how to get to City Hall?",
+     "ko": "시청에 어떻게 가는지 알려주시겠어요?"
+    },
+    {
+     "en": "Could you tell me how to get downtown?",
+     "ko": "시내에 어떻게 가는지 알려주시겠어요?"
+    },
+    {
+     "en": "Could you tell me how to get to this address?",
+     "ko": "이 주소에 어떻게 가는지 알려주시겠어요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "공항에 어떻게 가는지 알려주시겠어요?",
+     "en": "Could you tell me how to get to the airport?"
+    },
+    {
+     "ko": "가장 가까운 지하철역이 어디예요?",
+     "en": "Where's the nearest subway station?"
+    },
+    {
+     "ko": "여기서 걸어갈 수 있나요?",
+     "en": "Can I walk there from here?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Excuse me, could you tell me how to get to the museum?",
+     "ko": "실례합니다, 박물관에 어떻게 가는지 알려주시겠어요?"
+    },
+    {
+     "who": "B",
+     "en": "Sure. Take the subway, line 2, and get off at Green Park.",
+     "ko": "네. 지하철 2호선 타고 그린파크에서 내리세요."
+    },
+    {
+     "who": "A",
+     "en": "How many stops is that?",
+     "ko": "몇 정거장이에요?"
+    },
+    {
+     "who": "B",
+     "en": "About four. It takes maybe fifteen minutes.",
+     "ko": "네 정거장쯤요. 15분 정도 걸려요."
+    },
+    {
+     "who": "A",
+     "en": "Got it. Thank you so much.",
+     "ko": "알겠어요. 정말 감사합니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Excuse me.",
+     "ko": "실례합니다."
+    },
+    {
+     "en": "Get off at ~",
+     "ko": "~에서 내리세요"
+    },
+    {
+     "en": "How many stops?",
+     "ko": "몇 정거장이에요?"
+    },
+    {
+     "en": "It takes about ~ minutes.",
+     "ko": "~분 정도 걸려요."
+    },
+    {
+     "en": "I think I'm lost.",
+     "ko": "길을 잃은 것 같아요."
+    }
+   ],
+   "tip": {
+    "title": "Excuse me는 필수",
+    "body": "모르는 사람에게 말 걸 때 Excuse me 없이 바로 질문하면 무례하게 들립니다. 항상 먼저 붙이세요."
+   }
+  },
+  {
+   "day": 6,
+   "theme": "카페 주문",
+   "track": "일상",
+   "pattern": {
+    "form": "Can I get ~?",
+    "ko": "~ 주세요",
+    "note": "미국에서 가장 흔한 주문 표현. I want ~ 는 쓰지 마세요."
+   },
+   "examples": [
+    {
+     "en": "Can I get an iced americano?",
+     "ko": "아이스 아메리카노 주세요."
+    },
+    {
+     "en": "Can I get a large latte, please?",
+     "ko": "라지 라떼 하나 주세요."
+    },
+    {
+     "en": "Can I get that to go?",
+     "ko": "그거 포장해 주세요."
+    },
+    {
+     "en": "Can I get a receipt?",
+     "ko": "영수증 주세요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "따뜻한 아메리카노 하나 주세요.",
+     "en": "Can I get a hot americano?"
+    },
+    {
+     "ko": "물 한 잔 주세요.",
+     "en": "Can I get a glass of water?"
+    },
+    {
+     "ko": "여기서 먹을게요.",
+     "en": "I'll have it here."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hi, what can I get for you?",
+     "ko": "안녕하세요, 뭐 드릴까요?"
+    },
+    {
+     "who": "B",
+     "en": "Can I get a medium iced latte, please?",
+     "ko": "미디엄 아이스 라떼 하나 주세요."
+    },
+    {
+     "who": "A",
+     "en": "Sure. For here or to go?",
+     "ko": "네. 여기서 드세요, 가져가세요?"
+    },
+    {
+     "who": "B",
+     "en": "To go, please. And could I get an extra shot?",
+     "ko": "포장이요. 샷 추가도 돼요?"
+    },
+    {
+     "who": "A",
+     "en": "No problem. That'll be 5 dollars.",
+     "ko": "물론이죠. 5달러입니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "For here or to go?",
+     "ko": "여기서 드세요, 가져가세요?"
+    },
+    {
+     "en": "an extra shot",
+     "ko": "샷 추가"
+    },
+    {
+     "en": "That'll be ~",
+     "ko": "~입니다 (금액)"
+    },
+    {
+     "en": "Keep the change.",
+     "ko": "거스름돈은 됐어요."
+    },
+    {
+     "en": "Could I get a cup of water?",
+     "ko": "물 한 컵 주실 수 있어요?"
+    }
+   ],
+   "tip": {
+    "title": "I want은 피하세요",
+    "body": "직설적이라 무례하게 들립니다. Can I get ~ / I'll have ~ / Could I have ~ 순으로 자연스럽습니다."
+   }
+  },
+  {
+   "day": 7,
+   "theme": "식당",
+   "track": "일상",
+   "pattern": {
+    "form": "I'll have ~",
+    "ko": "~로 할게요",
+    "note": "메뉴를 고를 때 원어민이 가장 많이 쓰는 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "I'll have the steak, please.",
+     "ko": "스테이크로 할게요."
+    },
+    {
+     "en": "I'll have what she's having.",
+     "ko": "저분과 같은 걸로 할게요."
+    },
+    {
+     "en": "I'll have the set menu.",
+     "ko": "세트 메뉴로 할게요."
+    },
+    {
+     "en": "I'll just have water, thanks.",
+     "ko": "저는 물만 주세요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "저는 파스타로 할게요.",
+     "en": "I'll have the pasta."
+    },
+    {
+     "ko": "같은 걸로 할게요.",
+     "en": "I'll have the same."
+    },
+    {
+     "ko": "이걸로 할게요.",
+     "en": "I'll have this one."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Are you ready to order?",
+     "ko": "주문하시겠어요?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. I'll have the grilled chicken, please.",
+     "ko": "네. 구운 치킨으로 할게요."
+    },
+    {
+     "who": "A",
+     "en": "How would you like your side? Fries or salad?",
+     "ko": "사이드는 어떻게 하시겠어요? 감자튀김이나 샐러드요."
+    },
+    {
+     "who": "B",
+     "en": "Salad, please. And could we get some more water?",
+     "ko": "샐러드요. 그리고 물 좀 더 주시겠어요?"
+    },
+    {
+     "who": "A",
+     "en": "Of course. I'll be right back.",
+     "ko": "물론이죠. 금방 가져다드릴게요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Are you ready to order?",
+     "ko": "주문하시겠어요?"
+    },
+    {
+     "en": "Could we get the check, please?",
+     "ko": "계산서 주시겠어요?"
+    },
+    {
+     "en": "It was delicious.",
+     "ko": "맛있었어요."
+    },
+    {
+     "en": "I'm allergic to ~",
+     "ko": "저는 ~ 알레르기가 있어요"
+    },
+    {
+     "en": "Can we split the bill?",
+     "ko": "따로 계산할 수 있을까요?"
+    }
+   ],
+   "tip": {
+    "title": "계산서는 check",
+    "body": "미국은 check, 영국은 bill입니다. \"Calculate please\"는 틀린 표현이에요."
+   }
+  },
+  {
+   "day": 8,
+   "theme": "쇼핑·교환",
+   "track": "일상",
+   "pattern": {
+    "form": "Do you have this in ~?",
+    "ko": "이거 ~로 있어요?",
+    "note": "사이즈, 색을 물을 때 통째로 외워 쓰는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "Do you have this in a medium?",
+     "ko": "이거 미디엄으로 있어요?"
+    },
+    {
+     "en": "Do you have this in black?",
+     "ko": "이거 검정색으로 있어요?"
+    },
+    {
+     "en": "Do you have this in a smaller size?",
+     "ko": "이거 더 작은 사이즈로 있어요?"
+    },
+    {
+     "en": "Do you have this in stock?",
+     "ko": "이거 재고 있어요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "이거 라지로 있어요?",
+     "en": "Do you have this in a large?"
+    },
+    {
+     "ko": "이거 다른 색으로 있어요?",
+     "en": "Do you have this in another color?"
+    },
+    {
+     "ko": "입어 봐도 돼요?",
+     "en": "Can I try this on?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Can I help you find anything?",
+     "ko": "찾으시는 거 도와드릴까요?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, do you have this in a medium?",
+     "ko": "네, 이거 미디엄으로 있어요?"
+    },
+    {
+     "who": "A",
+     "en": "Let me check in the back. ... Here you go.",
+     "ko": "창고에서 확인해 볼게요. ... 여기 있습니다."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. Can I try it on?",
+     "ko": "고마워요. 입어 봐도 돼요?"
+    },
+    {
+     "who": "A",
+     "en": "Sure, the fitting room is right over there.",
+     "ko": "그럼요, 탈의실은 바로 저쪽입니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "I'm just looking, thanks.",
+     "ko": "그냥 구경 중이에요, 고마워요."
+    },
+    {
+     "en": "Can I try this on?",
+     "ko": "입어 봐도 돼요?"
+    },
+    {
+     "en": "I'd like to return this.",
+     "ko": "이거 반품하고 싶어요."
+    },
+    {
+     "en": "Do you take cards?",
+     "ko": "카드 되나요?"
+    },
+    {
+     "en": "It doesn't fit.",
+     "ko": "사이즈가 안 맞아요."
+    }
+   ],
+   "tip": {
+    "title": "그냥 구경할 때",
+    "body": "점원이 다가오면 \"I'm just looking, thanks.\"라고 하면 됩니다. 무시하면 오히려 어색해요."
+   }
+  },
+  {
+   "day": 9,
+   "theme": "전화 영어",
+   "track": "일상",
+   "pattern": {
+    "form": "Can I call you back ~?",
+    "ko": "~에 다시 전화드려도 될까요?",
+    "note": "지금 통화가 어려울 때 쓰는 가장 쉬운 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "Can I call you back in ten minutes?",
+     "ko": "10분 뒤에 다시 전화드려도 될까요?"
+    },
+    {
+     "en": "Can I call you back later?",
+     "ko": "나중에 다시 전화드려도 될까요?"
+    },
+    {
+     "en": "Can I call you back after lunch?",
+     "ko": "점심 후에 다시 전화드려도 될까요?"
+    },
+    {
+     "en": "Can I call you back tomorrow?",
+     "ko": "내일 다시 전화드려도 될까요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "이따 다시 전화드릴게요.",
+     "en": "I'll call you back later."
+    },
+    {
+     "ko": "지금 통화 괜찮으세요?",
+     "en": "Is this a good time to talk?"
+    },
+    {
+     "ko": "잘 안 들려요.",
+     "en": "I can't hear you very well."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hello, this is Minsu. Is this a good time to talk?",
+     "ko": "여보세요, 민수입니다. 지금 통화 괜찮으세요?"
+    },
+    {
+     "who": "B",
+     "en": "Actually, I'm in a meeting. Can I call you back in twenty minutes?",
+     "ko": "사실 회의 중이에요. 20분 뒤에 다시 전화드려도 될까요?"
+    },
+    {
+     "who": "A",
+     "en": "Sure, no problem.",
+     "ko": "네, 괜찮아요."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. Talk to you soon.",
+     "ko": "고마워요. 곧 통화해요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "This is ~ (speaking).",
+     "ko": "저는 ~입니다. (전화에서)"
+    },
+    {
+     "en": "Is this a good time?",
+     "ko": "지금 통화 괜찮으세요?"
+    },
+    {
+     "en": "You're breaking up.",
+     "ko": "소리가 끊겨요."
+    },
+    {
+     "en": "Could you speak up a little?",
+     "ko": "조금만 크게 말씀해 주시겠어요?"
+    },
+    {
+     "en": "Talk to you soon.",
+     "ko": "곧 통화해요."
+    }
+   ],
+   "tip": {
+    "title": "전화에서 I am은 틀려요",
+    "body": "\"I am Minsu\"가 아니라 \"This is Minsu\"입니다. 상대를 물을 때도 \"Who are you?\"가 아니라 \"Who's calling, please?\"예요."
+   }
+  },
+  {
+   "day": 10,
+   "theme": "집·생활",
+   "track": "일상",
+   "pattern": {
+    "form": "Would you mind ~ing?",
+    "ko": "~해 주실 수 있을까요?",
+    "note": "부탁을 가장 정중하게 하는 틀. 뒤에 동사+ing가 옵니다."
+   },
+   "examples": [
+    {
+     "en": "Would you mind closing the window?",
+     "ko": "창문 좀 닫아 주실 수 있을까요?"
+    },
+    {
+     "en": "Would you mind turning it down?",
+     "ko": "소리 좀 줄여 주실 수 있을까요?"
+    },
+    {
+     "en": "Would you mind helping me with this?",
+     "ko": "이것 좀 도와주실 수 있을까요?"
+    },
+    {
+     "en": "Would you mind waiting a moment?",
+     "ko": "잠시만 기다려 주실 수 있을까요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "불 좀 꺼 주실 수 있을까요?",
+     "en": "Would you mind turning off the light?"
+    },
+    {
+     "ko": "문 좀 열어 주실 수 있을까요?",
+     "en": "Would you mind opening the door?"
+    },
+    {
+     "ko": "사진 좀 찍어 주실 수 있을까요?",
+     "en": "Would you mind taking a picture?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hey, would you mind turning the music down a bit?",
+     "ko": "저기, 음악 소리 좀 줄여 줄 수 있어요?"
+    },
+    {
+     "who": "B",
+     "en": "Oh, sorry. Is it too loud?",
+     "ko": "아, 미안해요. 너무 시끄러웠나요?"
+    },
+    {
+     "who": "A",
+     "en": "A little. I have an early morning tomorrow.",
+     "ko": "조금요. 내일 아침 일찍 나가야 해서요."
+    },
+    {
+     "who": "B",
+     "en": "No worries, I'll keep it down.",
+     "ko": "괜찮아요, 조용히 할게요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "No worries.",
+     "ko": "괜찮아요."
+    },
+    {
+     "en": "I'll keep it down.",
+     "ko": "조용히 할게요."
+    },
+    {
+     "en": "Is it too loud?",
+     "ko": "너무 시끄럽나요?"
+    },
+    {
+     "en": "Could you give me a hand?",
+     "ko": "좀 도와주실래요?"
+    },
+    {
+     "en": "I have an early morning.",
+     "ko": "내일 아침 일찍 나가요."
+    }
+   ],
+   "tip": {
+    "title": "Would you mind의 함정",
+    "body": "\"Would you mind ~?\"에 \"Yes\"라고 하면 '싫다'는 뜻입니다. 승낙은 \"Not at all\" 또는 \"Sure, no problem\"이에요."
+   }
+  },
+  {
+   "day": 11,
+   "theme": "취미·여가",
+   "track": "일상",
+   "pattern": {
+    "form": "I'm into ~",
+    "ko": "저는 ~에 빠져 있어요",
+    "note": "취미를 말할 때 I like 보다 생생하고 자연스럽습니다."
+   },
+   "examples": [
+    {
+     "en": "I'm into hiking these days.",
+     "ko": "요즘 등산에 빠져 있어요."
+    },
+    {
+     "en": "I'm really into cooking.",
+     "ko": "요리에 정말 빠져 있어요."
+    },
+    {
+     "en": "I'm not really into sports.",
+     "ko": "스포츠는 별로 안 좋아해요."
+    },
+    {
+     "en": "What are you into?",
+     "ko": "어떤 거 좋아하세요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "요즘 사진에 빠져 있어요.",
+     "en": "I'm into photography these days."
+    },
+    {
+     "ko": "게임은 별로 안 좋아해요.",
+     "en": "I'm not really into games."
+    },
+    {
+     "ko": "어떤 음악 좋아하세요?",
+     "en": "What kind of music are you into?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What do you usually do on weekends?",
+     "ko": "주말에 보통 뭐 하세요?"
+    },
+    {
+     "who": "B",
+     "en": "I'm into hiking these days. I go almost every Saturday.",
+     "ko": "요즘 등산에 빠져 있어요. 거의 매주 토요일에 가요."
+    },
+    {
+     "who": "A",
+     "en": "That's cool. I've never really tried it.",
+     "ko": "멋지네요. 저는 해본 적이 없어요."
+    },
+    {
+     "who": "B",
+     "en": "You should come sometime. It's easier than it looks.",
+     "ko": "언제 같이 가요. 보기보다 쉬워요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "What are you into?",
+     "ko": "어떤 거 좋아하세요?"
+    },
+    {
+     "en": "I've never tried it.",
+     "ko": "해본 적 없어요."
+    },
+    {
+     "en": "You should come sometime.",
+     "ko": "언제 같이 가요."
+    },
+    {
+     "en": "I'm not much of a ~ person.",
+     "ko": "저는 ~ 타입은 아니에요."
+    },
+    {
+     "en": "It's easier than it looks.",
+     "ko": "보기보다 쉬워요."
+    }
+   ],
+   "tip": {
+    "title": "취미는 현재진행이 자연스럽다",
+    "body": "\"My hobby is reading\"은 교과서 표현이에요. 원어민은 \"I'm into ~\" 또는 \"I've been getting into ~\"를 씁니다."
+   }
+  },
+  {
+   "day": 12,
+   "theme": "취향 말하기",
+   "track": "일상",
+   "pattern": {
+    "form": "I'd rather ~ than ~",
+    "ko": "~보다 ~하는 게 좋아요",
+    "note": "선호를 말할 때 쓰는 틀. rather 뒤에는 동사원형이 옵니다."
+   },
+   "examples": [
+    {
+     "en": "I'd rather stay in than go out.",
+     "ko": "나가는 것보다 집에 있는 게 좋아요."
+    },
+    {
+     "en": "I'd rather have coffee than tea.",
+     "ko": "차보다 커피가 좋아요."
+    },
+    {
+     "en": "I'd rather walk than take a taxi.",
+     "ko": "택시보다 걷는 게 좋아요."
+    },
+    {
+     "en": "I'd rather not talk about it.",
+     "ko": "그 얘기는 안 하고 싶어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "영화보다 책이 좋아요.",
+     "en": "I'd rather read than watch movies."
+    },
+    {
+     "ko": "오늘은 안 나가고 싶어요.",
+     "en": "I'd rather not go out today."
+    },
+    {
+     "ko": "밖에서 먹는 것보다 집밥이 좋아요.",
+     "en": "I'd rather eat at home than eat out."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Do you want to go see a movie tonight?",
+     "ko": "오늘 밤에 영화 보러 갈래요?"
+    },
+    {
+     "who": "B",
+     "en": "Honestly, I'd rather stay in. I'm pretty tired.",
+     "ko": "솔직히 집에 있고 싶어요. 좀 피곤해서요."
+    },
+    {
+     "who": "A",
+     "en": "No worries. Maybe this weekend?",
+     "ko": "괜찮아요. 그럼 이번 주말에요?"
+    },
+    {
+     "who": "B",
+     "en": "Sounds good. I'm more of a weekend person anyway.",
+     "ko": "좋아요. 저는 어차피 주말형 인간이에요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Honestly, ~",
+     "ko": "솔직히 말하면 ~"
+    },
+    {
+     "en": "I'm more of a ~ person.",
+     "ko": "저는 ~ 쪽이에요."
+    },
+    {
+     "en": "Sounds good.",
+     "ko": "좋아요."
+    },
+    {
+     "en": "It depends.",
+     "ko": "상황에 따라요."
+    },
+    {
+     "en": "Either way works for me.",
+     "ko": "저는 어느 쪽이든 괜찮아요."
+    }
+   ],
+   "tip": {
+    "title": "거절을 부드럽게",
+    "body": "\"I'd rather not\"은 \"No\"보다 훨씬 부드럽습니다. 이유를 짧게 덧붙이면 더 좋아요."
+   }
+  },
+  {
+   "day": 13,
+   "theme": "몸 상태·병원",
+   "track": "일상",
+   "pattern": {
+    "form": "I have a ~",
+    "ko": "~이 있어요 (증상)",
+    "note": "증상을 말하는 기본 틀. 통증은 부위 + hurts로도 말합니다."
+   },
+   "examples": [
+    {
+     "en": "I have a headache.",
+     "ko": "머리가 아파요."
+    },
+    {
+     "en": "I have a sore throat.",
+     "ko": "목이 아파요."
+    },
+    {
+     "en": "I have a fever.",
+     "ko": "열이 나요."
+    },
+    {
+     "en": "I have a stomachache.",
+     "ko": "배가 아파요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "기침이 나요.",
+     "en": "I have a cough."
+    },
+    {
+     "ko": "어제부터 아팠어요.",
+     "en": "I've felt sick since yesterday."
+    },
+    {
+     "ko": "여기가 아파요.",
+     "en": "It hurts right here."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What seems to be the problem?",
+     "ko": "어디가 불편하세요?"
+    },
+    {
+     "who": "B",
+     "en": "I have a sore throat and a slight fever.",
+     "ko": "목이 아프고 열이 좀 있어요."
+    },
+    {
+     "who": "A",
+     "en": "How long have you had these symptoms?",
+     "ko": "증상이 얼마나 되셨어요?"
+    },
+    {
+     "who": "B",
+     "en": "About three days now.",
+     "ko": "3일쯤 됐어요."
+    },
+    {
+     "who": "A",
+     "en": "I'll prescribe something. Get some rest.",
+     "ko": "약을 처방해 드릴게요. 푹 쉬세요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "What seems to be the problem?",
+     "ko": "어디가 불편하세요?"
+    },
+    {
+     "en": "How long have you had it?",
+     "ko": "얼마나 되셨어요?"
+    },
+    {
+     "en": "I don't feel well.",
+     "ko": "몸이 안 좋아요."
+    },
+    {
+     "en": "I'm feeling better.",
+     "ko": "좀 나아졌어요."
+    },
+    {
+     "en": "Get well soon.",
+     "ko": "빨리 나으세요."
+    }
+   ],
+   "tip": {
+    "title": "아플 때 sick과 hurt",
+    "body": "감기처럼 전반적으로 아프면 sick, 특정 부위가 아프면 \"My arm hurts\"처럼 hurt를 씁니다."
+   }
+  },
+  {
+   "day": 14,
+   "theme": "공항·체크인",
+   "track": "일상",
+   "pattern": {
+    "form": "I'm here for ~",
+    "ko": "~ 때문에 왔어요",
+    "note": "입국 심사, 방문 목적 등에서 바로 쓰는 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "I'm here for sightseeing.",
+     "ko": "관광하러 왔어요."
+    },
+    {
+     "en": "I'm here for business.",
+     "ko": "출장 왔어요."
+    },
+    {
+     "en": "I'm here for a conference.",
+     "ko": "학회 때문에 왔어요."
+    },
+    {
+     "en": "I'm here for two weeks.",
+     "ko": "2주 동안 머물러요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "친구 만나러 왔어요.",
+     "en": "I'm here to visit a friend."
+    },
+    {
+     "ko": "일주일 있을 거예요.",
+     "en": "I'll be here for a week."
+    },
+    {
+     "ko": "창가 자리로 주세요.",
+     "en": "Could I get a window seat?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What's the purpose of your visit?",
+     "ko": "방문 목적이 무엇인가요?"
+    },
+    {
+     "who": "B",
+     "en": "I'm here for sightseeing.",
+     "ko": "관광하러 왔어요."
+    },
+    {
+     "who": "A",
+     "en": "How long will you be staying?",
+     "ko": "얼마나 머무르실 건가요?"
+    },
+    {
+     "who": "B",
+     "en": "About ten days.",
+     "ko": "열흘 정도요."
+    },
+    {
+     "who": "A",
+     "en": "Enjoy your stay.",
+     "ko": "즐겁게 지내세요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "What's the purpose of your visit?",
+     "ko": "방문 목적이 무엇인가요?"
+    },
+    {
+     "en": "Do I need to check this in?",
+     "ko": "이거 부쳐야 하나요?"
+    },
+    {
+     "en": "Where's the baggage claim?",
+     "ko": "수하물 찾는 곳이 어디예요?"
+    },
+    {
+     "en": "I have a connecting flight.",
+     "ko": "연결 항공편이 있어요."
+    },
+    {
+     "en": "Enjoy your stay.",
+     "ko": "즐겁게 지내세요."
+    }
+   ],
+   "tip": {
+    "title": "입국 심사는 짧게",
+    "body": "길게 설명할 필요 없습니다. \"Sightseeing.\" \"Ten days.\" 처럼 단어로 답해도 전혀 무례하지 않아요."
+   }
+  },
+  {
+   "day": 15,
+   "theme": "호텔·관광",
+   "track": "일상",
+   "pattern": {
+    "form": "Is ~ included?",
+    "ko": "~이 포함되어 있나요?",
+    "note": "요금에 무엇이 포함인지 확인할 때 쓰는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "Is breakfast included?",
+     "ko": "조식이 포함되어 있나요?"
+    },
+    {
+     "en": "Is Wi-Fi included?",
+     "ko": "와이파이가 포함되어 있나요?"
+    },
+    {
+     "en": "Is tax included?",
+     "ko": "세금이 포함된 가격인가요?"
+    },
+    {
+     "en": "Is the tour included?",
+     "ko": "투어가 포함되어 있나요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "주차가 포함되어 있나요?",
+     "en": "Is parking included?"
+    },
+    {
+     "ko": "체크인 몇 시예요?",
+     "en": "What time is check-in?"
+    },
+    {
+     "ko": "짐을 맡길 수 있을까요?",
+     "en": "Could I leave my luggage here?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Checking in under Park, for two nights.",
+     "ko": "박 이름으로 2박 체크인할게요."
+    },
+    {
+     "who": "B",
+     "en": "Found it. Here's your key card. Room 507.",
+     "ko": "확인됐습니다. 키카드 여기 있습니다. 507호입니다."
+    },
+    {
+     "who": "A",
+     "en": "Thanks. Is breakfast included?",
+     "ko": "감사합니다. 조식 포함인가요?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, from 7 to 10 in the dining room.",
+     "ko": "네, 7시부터 10시까지 다이닝룸에서요."
+    },
+    {
+     "who": "A",
+     "en": "Great. Could I get a wake-up call at 6?",
+     "ko": "좋네요. 6시에 모닝콜 부탁드려도 될까요?"
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Checking in under ~",
+     "ko": "~ 이름으로 체크인할게요"
+    },
+    {
+     "en": "What time is checkout?",
+     "ko": "체크아웃 몇 시예요?"
+    },
+    {
+     "en": "Could I get a wake-up call?",
+     "ko": "모닝콜 부탁드려도 될까요?"
+    },
+    {
+     "en": "Is there a fee for that?",
+     "ko": "그거 추가 요금이 있나요?"
+    },
+    {
+     "en": "Do you have any recommendations?",
+     "ko": "추천해 주실 만한 거 있어요?"
+    }
+   ],
+   "tip": {
+    "title": "추천받는 한마디",
+    "body": "\"Do you have any recommendations?\"는 호텔, 식당, 관광지 어디서나 통합니다. 현지인 정보를 얻는 가장 쉬운 문장이에요."
+   }
+  },
+  {
+   "day": 16,
+   "theme": "문제 생겼을 때",
+   "track": "일상",
+   "pattern": {
+    "form": "There's something wrong with ~",
+    "ko": "~에 문제가 있어요",
+    "note": "고장, 오류를 알릴 때 쓰는 안전한 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "There's something wrong with the air conditioner.",
+     "ko": "에어컨에 문제가 있어요."
+    },
+    {
+     "en": "There's something wrong with my order.",
+     "ko": "제 주문에 문제가 있어요."
+    },
+    {
+     "en": "There's something wrong with the Wi-Fi.",
+     "ko": "와이파이에 문제가 있어요."
+    },
+    {
+     "en": "There's something wrong with this charge.",
+     "ko": "이 결제에 문제가 있어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "제 방 샤워기에 문제가 있어요.",
+     "en": "There's something wrong with the shower in my room."
+    },
+    {
+     "ko": "가방을 잃어버렸어요.",
+     "en": "I lost my bag."
+    },
+    {
+     "ko": "이건 제가 주문한 게 아니에요.",
+     "en": "This isn't what I ordered."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Front desk, how can I help you?",
+     "ko": "프런트입니다, 무엇을 도와드릴까요?"
+    },
+    {
+     "who": "B",
+     "en": "Hi, there's something wrong with the heater in room 507.",
+     "ko": "안녕하세요, 507호 난방기에 문제가 있어요."
+    },
+    {
+     "who": "A",
+     "en": "I'm sorry about that. I'll send someone up right away.",
+     "ko": "불편을 드려 죄송합니다. 바로 사람을 보내겠습니다."
+    },
+    {
+     "who": "B",
+     "en": "Thank you. Also, could I get an extra towel?",
+     "ko": "감사합니다. 그리고 수건 하나 더 주실 수 있을까요?"
+    }
+   ],
+   "chunks": [
+    {
+     "en": "I'm sorry about that.",
+     "ko": "불편을 드려 죄송합니다."
+    },
+    {
+     "en": "right away",
+     "ko": "바로, 즉시"
+    },
+    {
+     "en": "It's not working.",
+     "ko": "작동이 안 돼요."
+    },
+    {
+     "en": "Could you take a look at it?",
+     "ko": "한번 봐 주시겠어요?"
+    },
+    {
+     "en": "I'd like to speak to the manager.",
+     "ko": "책임자와 얘기하고 싶어요."
+    }
+   ],
+   "tip": {
+    "title": "화내지 않고 강하게",
+    "body": "불만은 \"There's something wrong with ~\" + \"Could you take a look?\"이면 충분합니다. 차분한 톤이 오히려 빨리 해결돼요."
+   }
+  },
+  {
+   "day": 17,
+   "theme": "부탁·거절",
+   "track": "일상",
+   "pattern": {
+    "form": "Do you mind if I ~?",
+    "ko": "제가 ~해도 될까요?",
+    "note": "허락을 구하는 정중한 틀. 뒤에 동사원형이 옵니다."
+   },
+   "examples": [
+    {
+     "en": "Do you mind if I sit here?",
+     "ko": "여기 앉아도 될까요?"
+    },
+    {
+     "en": "Do you mind if I open the window?",
+     "ko": "창문 열어도 될까요?"
+    },
+    {
+     "en": "Do you mind if I join you?",
+     "ko": "같이 해도 될까요?"
+    },
+    {
+     "en": "Do you mind if I take a look?",
+     "ko": "좀 봐도 될까요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "사진 찍어도 될까요?",
+     "en": "Do you mind if I take a picture?"
+    },
+    {
+     "ko": "잠깐 쉬어도 될까요?",
+     "en": "Do you mind if I take a break?"
+    },
+    {
+     "ko": "먼저 가도 될까요?",
+     "en": "Do you mind if I leave early?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Do you mind if I sit here?",
+     "ko": "여기 앉아도 될까요?"
+    },
+    {
+     "who": "B",
+     "en": "Not at all, go ahead.",
+     "ko": "전혀요, 앉으세요."
+    },
+    {
+     "who": "A",
+     "en": "Thanks. Is this seat usually busy?",
+     "ko": "고마워요. 여기 보통 사람 많아요?"
+    },
+    {
+     "who": "B",
+     "en": "Around lunch, yeah. Mornings are quiet.",
+     "ko": "점심때는요. 아침엔 조용해요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Not at all.",
+     "ko": "전혀요. (괜찮아요)"
+    },
+    {
+     "en": "Go ahead.",
+     "ko": "그러세요."
+    },
+    {
+     "en": "I'd love to, but ~",
+     "ko": "그러고 싶은데 ~"
+    },
+    {
+     "en": "Maybe another time.",
+     "ko": "다음 기회에요."
+    },
+    {
+     "en": "Could you do me a favor?",
+     "ko": "부탁 하나만 들어줄래요?"
+    }
+   ],
+   "tip": {
+    "title": "거절의 공식",
+    "body": "\"I'd love to, but + 이유 + Maybe another time.\" 세 덩어리면 무례하지 않게 거절할 수 있습니다."
+   }
+  },
+  {
+   "day": 18,
+   "theme": "감정·공감",
+   "track": "일상",
+   "pattern": {
+    "form": "That must have been ~",
+    "ko": "~했겠어요",
+    "note": "상대 이야기에 공감할 때 쓰는 표현. 영어 대화에서 매우 자주 씁니다."
+   },
+   "examples": [
+    {
+     "en": "That must have been hard.",
+     "ko": "힘들었겠어요."
+    },
+    {
+     "en": "That must have been fun.",
+     "ko": "재밌었겠어요."
+    },
+    {
+     "en": "That must have been frustrating.",
+     "ko": "답답했겠어요."
+    },
+    {
+     "en": "That must be exciting.",
+     "ko": "신나겠어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "무서웠겠어요.",
+     "en": "That must have been scary."
+    },
+    {
+     "ko": "실망했겠어요.",
+     "en": "That must have been disappointing."
+    },
+    {
+     "ko": "뿌듯하겠어요.",
+     "en": "You must be proud."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "I finally finished my thesis last night.",
+     "ko": "어젯밤에 드디어 논문을 끝냈어요."
+    },
+    {
+     "who": "B",
+     "en": "Wow, that must have been a lot of work.",
+     "ko": "와, 일이 엄청 많았겠어요."
+    },
+    {
+     "who": "A",
+     "en": "It was. I barely slept for a week.",
+     "ko": "그랬죠. 일주일 동안 거의 못 잤어요."
+    },
+    {
+     "who": "B",
+     "en": "Well, congratulations. You deserve a break.",
+     "ko": "축하해요. 좀 쉬어도 돼요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "That's too bad.",
+     "ko": "안타깝네요."
+    },
+    {
+     "en": "I know how you feel.",
+     "ko": "어떤 기분인지 알아요."
+    },
+    {
+     "en": "You deserve it.",
+     "ko": "그럴 자격 있어요."
+    },
+    {
+     "en": "Good for you!",
+     "ko": "잘됐네요!"
+    },
+    {
+     "en": "Hang in there.",
+     "ko": "힘내세요."
+    }
+   ],
+   "tip": {
+    "title": "공감 한마디가 대화를 살린다",
+    "body": "영어 대화에서는 정보보다 리액션이 중요합니다. \"That must have been ~\" 한 문장이면 대화가 훨씬 따뜻해져요."
+   }
+  },
+  {
+   "day": 19,
+   "theme": "첫 출근·소개",
+   "track": "직장",
+   "pattern": {
+    "form": "I just joined ~",
+    "ko": "~에 막 입사했어요",
+    "note": "새 환경에서 자기를 소개할 때 쓰는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "I just joined the marketing team.",
+     "ko": "마케팅팀에 막 합류했어요."
+    },
+    {
+     "en": "I just joined last week.",
+     "ko": "지난주에 막 입사했어요."
+    },
+    {
+     "en": "I just joined as an intern.",
+     "ko": "인턴으로 막 들어왔어요."
+    },
+    {
+     "en": "I'll be working on supply chain projects.",
+     "ko": "공급망 프로젝트를 맡게 됐어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "물류팀에 막 합류했어요.",
+     "en": "I just joined the logistics team."
+    },
+    {
+     "ko": "어제 입사했어요.",
+     "en": "I started yesterday."
+    },
+    {
+     "ko": "앞으로 잘 부탁드립니다.",
+     "en": "I'm looking forward to working with you."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hi, you must be the new hire. I'm Dan.",
+     "ko": "안녕하세요, 신입이시죠. 저는 댄이에요."
+    },
+    {
+     "who": "B",
+     "en": "Yes, I'm Minsu. I just joined the SCM team.",
+     "ko": "네, 민수예요. SCM팀에 막 합류했어요."
+    },
+    {
+     "who": "A",
+     "en": "Welcome aboard. How's your first week going?",
+     "ko": "환영해요. 첫 주는 어때요?"
+    },
+    {
+     "who": "B",
+     "en": "A lot to learn, but everyone's been helpful.",
+     "ko": "배울 게 많지만 다들 잘 도와주세요."
+    },
+    {
+     "who": "A",
+     "en": "Let me know if you need anything.",
+     "ko": "필요한 거 있으면 말해요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Welcome aboard.",
+     "ko": "입사를 환영해요."
+    },
+    {
+     "en": "a lot to learn",
+     "ko": "배울 게 많아요"
+    },
+    {
+     "en": "Let me know if you need anything.",
+     "ko": "필요한 거 있으면 말해요."
+    },
+    {
+     "en": "I'm still getting the hang of it.",
+     "ko": "아직 익히는 중이에요."
+    },
+    {
+     "en": "Who should I talk to about ~?",
+     "ko": "~는 누구한테 물어보면 되나요?"
+    }
+   ],
+   "tip": {
+    "title": "모를 때 당당하게",
+    "body": "\"I'm still getting the hang of it.\"은 신입이 쓰기 좋은 표현입니다. 모르는 걸 숨기기보다 이렇게 말하고 묻는 게 평가가 좋아요."
+   }
+  },
+  {
+   "day": 20,
+   "theme": "일정·회의 잡기",
+   "track": "직장",
+   "pattern": {
+    "form": "Would ~ work for you?",
+    "ko": "~ 괜찮으세요?",
+    "note": "일정 제안의 정중한 표준 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "Would Tuesday work for you?",
+     "ko": "화요일 괜찮으세요?"
+    },
+    {
+     "en": "Would 3 p.m. work for you?",
+     "ko": "오후 3시 괜찮으세요?"
+    },
+    {
+     "en": "Would next week work better?",
+     "ko": "다음 주가 더 나으세요?"
+    },
+    {
+     "en": "Would a quick call work?",
+     "ko": "짧게 통화 가능할까요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "목요일 오전 괜찮으세요?",
+     "en": "Would Thursday morning work for you?"
+    },
+    {
+     "ko": "30분 정도면 될까요?",
+     "en": "Would thirty minutes be enough?"
+    },
+    {
+     "ko": "화상으로 해도 될까요?",
+     "en": "Would a video call work?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "We should go over the numbers before Friday.",
+     "ko": "금요일 전에 수치를 검토해야 해요."
+    },
+    {
+     "who": "B",
+     "en": "Agreed. Would Wednesday at 2 work for you?",
+     "ko": "동의해요. 수요일 2시 괜찮으세요?"
+    },
+    {
+     "who": "A",
+     "en": "Wednesday's tight. Could we do Thursday instead?",
+     "ko": "수요일은 빠듯해요. 목요일로 해도 될까요?"
+    },
+    {
+     "who": "B",
+     "en": "That works. I'll send a calendar invite.",
+     "ko": "좋아요. 캘린더 초대 보낼게요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "I'll send a calendar invite.",
+     "ko": "캘린더 초대 보낼게요."
+    },
+    {
+     "en": "Let's set up a meeting.",
+     "ko": "회의 잡읍시다."
+    },
+    {
+     "en": "Can we push it back?",
+     "ko": "좀 미룰 수 있을까요?"
+    },
+    {
+     "en": "I'm tied up until noon.",
+     "ko": "정오까지는 일정이 꽉 찼어요."
+    },
+    {
+     "en": "Does that work for everyone?",
+     "ko": "다들 괜찮으세요?"
+    }
+   ],
+   "tip": {
+    "title": "거절 대신 대안을",
+    "body": "\"I can't\"보다 \"Could we do Thursday instead?\"처럼 대안을 제시하면 훨씬 협조적으로 들립니다."
+   }
+  },
+  {
+   "day": 21,
+   "theme": "회의에서 의견 말하기",
+   "track": "직장",
+   "pattern": {
+    "form": "I think we should ~",
+    "ko": "~해야 할 것 같아요",
+    "note": "의견을 부드럽게 제시하는 가장 안전한 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "I think we should double-check the numbers.",
+     "ko": "수치를 다시 확인해야 할 것 같아요."
+    },
+    {
+     "en": "I think we should wait until next week.",
+     "ko": "다음 주까지 기다려야 할 것 같아요."
+    },
+    {
+     "en": "I think we should ask the supplier first.",
+     "ko": "공급업체에 먼저 물어봐야 할 것 같아요."
+    },
+    {
+     "en": "I think we should keep it simple.",
+     "ko": "단순하게 가는 게 좋을 것 같아요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "예산을 먼저 확인해야 할 것 같아요.",
+     "en": "I think we should check the budget first."
+    },
+    {
+     "ko": "고객에게 물어봐야 할 것 같아요.",
+     "en": "I think we should ask the client."
+    },
+    {
+     "ko": "조금 더 논의해야 할 것 같아요.",
+     "en": "I think we should discuss it a bit more."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "So, should we go with option A or B?",
+     "ko": "그래서 A안으로 갈까요, B안으로 갈까요?"
+    },
+    {
+     "who": "B",
+     "en": "I think we should go with A. It's cheaper to start.",
+     "ko": "A안이 좋을 것 같아요. 시작 비용이 더 싸요."
+    },
+    {
+     "who": "A",
+     "en": "That's a good point. What about the timeline?",
+     "ko": "좋은 지적이에요. 일정은요?"
+    },
+    {
+     "who": "B",
+     "en": "If I understand correctly, we have until March.",
+     "ko": "제가 이해한 게 맞다면 3월까지예요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "That's a good point.",
+     "ko": "좋은 지적이에요."
+    },
+    {
+     "en": "If I understand correctly, ~",
+     "ko": "제가 이해한 게 맞다면 ~"
+    },
+    {
+     "en": "I see what you mean, but ~",
+     "ko": "무슨 말인지 알겠는데 ~"
+    },
+    {
+     "en": "Could you clarify that?",
+     "ko": "좀 더 설명해 주시겠어요?"
+    },
+    {
+     "en": "Let's circle back to this.",
+     "ko": "이건 나중에 다시 얘기해요."
+    }
+   ],
+   "tip": {
+    "title": "반대할 때 쿠션 넣기",
+    "body": "바로 \"I disagree\"라고 하면 셉니다. \"I see what you mean, but ~\"으로 시작하면 의견은 분명히 전하면서 부드러워요."
+   }
+  },
+  {
+   "day": 22,
+   "theme": "진행 상황 보고",
+   "track": "직장",
+   "pattern": {
+    "form": "I'm currently working on ~",
+    "ko": "지금 ~을 진행 중이에요",
+    "note": "상황 보고의 기본. 묻기 전에 먼저 말하면 신뢰가 쌓입니다."
+   },
+   "examples": [
+    {
+     "en": "I'm currently working on the report.",
+     "ko": "지금 보고서를 작성 중이에요."
+    },
+    {
+     "en": "I'm currently waiting on the vendor.",
+     "ko": "지금 공급업체 답변을 기다리는 중이에요."
+    },
+    {
+     "en": "I'm currently about halfway done.",
+     "ko": "지금 절반쯤 끝냈어요."
+    },
+    {
+     "en": "I'm currently blocked on one thing.",
+     "ko": "지금 한 가지 때문에 막혀 있어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "지금 데이터를 정리 중이에요.",
+     "en": "I'm currently organizing the data."
+    },
+    {
+     "ko": "예정대로 진행 중이에요.",
+     "en": "We're on track."
+    },
+    {
+     "ko": "조금 늦어지고 있어요.",
+     "en": "We're running a bit behind."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "How's the analysis coming along?",
+     "ko": "분석은 어떻게 돼 가요?"
+    },
+    {
+     "who": "B",
+     "en": "I'm currently about halfway done. I should finish by Thursday.",
+     "ko": "지금 절반쯤 했어요. 목요일까지는 끝낼 것 같아요."
+    },
+    {
+     "who": "A",
+     "en": "Any blockers?",
+     "ko": "막히는 거 있어요?"
+    },
+    {
+     "who": "B",
+     "en": "One. I'm waiting on data from the logistics team.",
+     "ko": "하나요. 물류팀 데이터를 기다리고 있어요."
+    },
+    {
+     "who": "A",
+     "en": "I'll follow up with them today.",
+     "ko": "오늘 제가 확인해 볼게요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "How's it coming along?",
+     "ko": "어떻게 돼 가요?"
+    },
+    {
+     "en": "We're on track.",
+     "ko": "예정대로 진행 중이에요."
+    },
+    {
+     "en": "Any blockers?",
+     "ko": "막히는 거 있어요?"
+    },
+    {
+     "en": "I'll follow up with them.",
+     "ko": "제가 확인해 볼게요."
+    },
+    {
+     "en": "I'll keep you posted.",
+     "ko": "진행 상황 계속 알려드릴게요."
+    }
+   ],
+   "tip": {
+    "title": "나쁜 소식은 빨리",
+    "body": "늦어질 것 같으면 \"We're running a bit behind, and here's my plan.\"처럼 상황 + 계획을 함께 말하세요. 숨기는 것이 가장 나쁩니다."
+   }
+  },
+  {
+   "day": 23,
+   "theme": "메신저·이메일 구어체",
+   "track": "직장",
+   "pattern": {
+    "form": "Just a heads-up, ~",
+    "ko": "미리 알려드리면 ~",
+    "note": "짧은 공지나 사전 안내를 할 때 쓰는 실무 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "Just a heads-up, I'll be out tomorrow.",
+     "ko": "미리 알려드리면 내일 자리를 비웁니다."
+    },
+    {
+     "en": "Just a heads-up, the deadline moved up.",
+     "ko": "미리 알려드리면 마감이 앞당겨졌어요."
+    },
+    {
+     "en": "Just a heads-up, the file is pretty big.",
+     "ko": "미리 말씀드리면 파일이 좀 커요."
+    },
+    {
+     "en": "Just a heads-up, I added two slides.",
+     "ko": "미리 알려드리면 슬라이드 두 장을 추가했어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "미리 알려드리면 회의가 취소됐어요.",
+     "en": "Just a heads-up, the meeting is canceled."
+    },
+    {
+     "ko": "확인 부탁드립니다.",
+     "en": "Could you take a look when you get a chance?"
+    },
+    {
+     "ko": "자료 첨부했습니다.",
+     "en": "I've attached the file."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Just a heads-up, the client moved the call to 4.",
+     "ko": "미리 알려드리면 고객이 통화를 4시로 옮겼어요."
+    },
+    {
+     "who": "B",
+     "en": "Thanks for the heads-up. Do I need to prepare anything?",
+     "ko": "알려줘서 고마워요. 제가 준비할 거 있나요?"
+    },
+    {
+     "who": "A",
+     "en": "Just the latest numbers. I'll share the deck.",
+     "ko": "최신 수치만요. 자료는 제가 공유할게요."
+    },
+    {
+     "who": "B",
+     "en": "Got it. I'll have them ready.",
+     "ko": "알겠어요. 준비해 둘게요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Thanks for the heads-up.",
+     "ko": "알려줘서 고마워요."
+    },
+    {
+     "en": "when you get a chance",
+     "ko": "시간 될 때"
+    },
+    {
+     "en": "Got it.",
+     "ko": "알겠습니다."
+    },
+    {
+     "en": "I'll loop in ~",
+     "ko": "~도 참조로 넣을게요"
+    },
+    {
+     "en": "Sounds good to me.",
+     "ko": "저는 좋아요."
+    }
+   ],
+   "tip": {
+    "title": "메신저는 짧게",
+    "body": "실무 영어는 문법보다 속도입니다. \"Got it.\" \"Will do.\" \"On it.\" 세 개만 알아도 대부분의 확인 답장이 됩니다."
+   }
+  },
+  {
+   "day": 24,
+   "theme": "부탁·확인 요청",
+   "track": "직장",
+   "pattern": {
+    "form": "Could you walk me through ~?",
+    "ko": "~을 차근차근 설명해 주시겠어요?",
+    "note": "모르는 걸 물을 때 가장 전문적으로 들리는 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "Could you walk me through the process?",
+     "ko": "절차를 차근차근 설명해 주시겠어요?"
+    },
+    {
+     "en": "Could you walk me through this report?",
+     "ko": "이 보고서를 설명해 주시겠어요?"
+    },
+    {
+     "en": "Could you walk me through how it works?",
+     "ko": "어떻게 작동하는지 설명해 주시겠어요?"
+    },
+    {
+     "en": "Could you walk me through your reasoning?",
+     "ko": "어떻게 그렇게 판단하셨는지 설명해 주시겠어요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "이 양식 작성법을 알려주시겠어요?",
+     "en": "Could you walk me through this form?"
+    },
+    {
+     "ko": "한 번 더 확인해 주시겠어요?",
+     "en": "Could you double-check this for me?"
+    },
+    {
+     "ko": "우선순위를 알려주시겠어요?",
+     "en": "Could you let me know the priority?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Do you have a minute? I have a quick question.",
+     "ko": "잠깐 시간 있으세요? 간단한 질문이 있어요."
+    },
+    {
+     "who": "B",
+     "en": "Sure, what's up?",
+     "ko": "그럼요, 뭔데요?"
+    },
+    {
+     "who": "A",
+     "en": "Could you walk me through how we calculate safety stock?",
+     "ko": "안전재고를 어떻게 계산하는지 설명해 주시겠어요?"
+    },
+    {
+     "who": "B",
+     "en": "Of course. Let's go over it on the whiteboard.",
+     "ko": "물론이죠. 화이트보드에서 같이 봐요."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Do you have a minute?",
+     "ko": "잠깐 시간 있으세요?"
+    },
+    {
+     "en": "What's up?",
+     "ko": "무슨 일이에요?"
+    },
+    {
+     "en": "I have a quick question.",
+     "ko": "간단한 질문이 있어요."
+    },
+    {
+     "en": "No rush.",
+     "ko": "급하진 않아요."
+    },
+    {
+     "en": "Whenever you have time.",
+     "ko": "시간 되실 때 언제든요."
+    }
+   ],
+   "tip": {
+    "title": "질문 전에 한 문장",
+    "body": "바로 질문하기보다 \"Do you have a minute?\"로 시작하면 상대가 준비할 수 있어 훨씬 매끄럽습니다."
+   }
+  },
+  {
+   "day": 25,
+   "theme": "문제 보고·사과",
+   "track": "직장",
+   "pattern": {
+    "form": "We ran into ~",
+    "ko": "~ 문제가 생겼어요",
+    "note": "사고나 장애를 보고할 때 쓰는 담백한 표현입니다."
+   },
+   "examples": [
+    {
+     "en": "We ran into a problem with the shipment.",
+     "ko": "배송에 문제가 생겼어요."
+    },
+    {
+     "en": "We ran into a delay.",
+     "ko": "지연이 생겼어요."
+    },
+    {
+     "en": "We ran into a technical issue.",
+     "ko": "기술적인 문제가 생겼어요."
+    },
+    {
+     "en": "We ran into some pushback from the client.",
+     "ko": "고객 쪽에서 반대가 좀 있었어요."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "시스템에 문제가 생겼어요.",
+     "en": "We ran into an issue with the system."
+    },
+    {
+     "ko": "제 실수였습니다.",
+     "en": "That was my mistake."
+    },
+    {
+     "ko": "다시는 없도록 하겠습니다.",
+     "en": "I'll make sure it doesn't happen again."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "We ran into a problem with the Busan shipment.",
+     "ko": "부산 화물에 문제가 생겼어요."
+    },
+    {
+     "who": "B",
+     "en": "What happened?",
+     "ko": "무슨 일이에요?"
+    },
+    {
+     "who": "A",
+     "en": "It's stuck at customs. One form was incomplete. That was my mistake.",
+     "ko": "세관에 묶였어요. 서류 하나가 미비했어요. 제 실수였습니다."
+    },
+    {
+     "who": "B",
+     "en": "Okay. What's the plan?",
+     "ko": "알겠어요. 계획이 뭐예요?"
+    },
+    {
+     "who": "A",
+     "en": "I resubmitted it this morning, and I'll confirm by noon.",
+     "ko": "오늘 아침에 재제출했고, 정오까지 확인하겠습니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "What's the plan?",
+     "ko": "계획이 뭐예요?"
+    },
+    {
+     "en": "That was my mistake.",
+     "ko": "제 실수였습니다."
+    },
+    {
+     "en": "I'll make sure it doesn't happen again.",
+     "ko": "다시는 없도록 하겠습니다."
+    },
+    {
+     "en": "I take full responsibility.",
+     "ko": "제가 전적으로 책임지겠습니다."
+    },
+    {
+     "en": "Here's what I'm doing about it.",
+     "ko": "이렇게 조치하고 있습니다."
+    }
+   ],
+   "tip": {
+    "title": "사과는 짧게, 해결은 길게",
+    "body": "\"I'm so sorry\"를 반복하기보다 사실 → 원인 → 조치 순서로 말하세요. 실무에서는 그게 더 신뢰를 얻습니다."
+   }
+  },
+  {
+   "day": 26,
+   "theme": "면접: 자기소개",
+   "track": "면접",
+   "pattern": {
+    "form": "I'm someone who ~",
+    "ko": "저는 ~한 사람입니다",
+    "note": "면접 자기소개를 성격이나 강점 중심으로 시작하는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "I'm someone who enjoys solving problems.",
+     "ko": "저는 문제 해결을 즐기는 사람입니다."
+    },
+    {
+     "en": "I'm someone who pays attention to detail.",
+     "ko": "저는 세부 사항을 꼼꼼히 보는 사람입니다."
+    },
+    {
+     "en": "I'm someone who works well with others.",
+     "ko": "저는 사람들과 잘 협업하는 사람입니다."
+    },
+    {
+     "en": "I'm someone who learns quickly.",
+     "ko": "저는 빠르게 배우는 사람입니다."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "저는 데이터로 판단하는 사람입니다.",
+     "en": "I'm someone who makes decisions based on data."
+    },
+    {
+     "ko": "산업공학을 전공했습니다.",
+     "en": "I majored in industrial engineering."
+    },
+    {
+     "ko": "물류 분야에서 일하고 싶습니다.",
+     "en": "I'd like to work in logistics."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Tell me a little about yourself.",
+     "ko": "자기소개를 간단히 해 주세요."
+    },
+    {
+     "who": "B",
+     "en": "Sure. I majored in industrial engineering, and I'm someone who enjoys solving problems with data.",
+     "ko": "네. 산업공학을 전공했고, 데이터로 문제를 푸는 걸 즐기는 사람입니다."
+    },
+    {
+     "who": "A",
+     "en": "Can you give me an example?",
+     "ko": "예를 들어 주시겠어요?"
+    },
+    {
+     "who": "B",
+     "en": "In a class project, I redesigned a warehouse layout and cut travel distance by 20 percent.",
+     "ko": "수업 프로젝트에서 창고 배치를 다시 설계해 이동 거리를 20% 줄였습니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Tell me about yourself.",
+     "ko": "자기소개 해 주세요."
+    },
+    {
+     "en": "Can you give me an example?",
+     "ko": "예를 들어 주시겠어요?"
+    },
+    {
+     "en": "I majored in ~",
+     "ko": "~을 전공했습니다"
+    },
+    {
+     "en": "Thank you for having me.",
+     "ko": "시간 내주셔서 감사합니다."
+    },
+    {
+     "en": "That's a great question.",
+     "ko": "좋은 질문입니다."
+    }
+   ],
+   "tip": {
+    "title": "자기소개는 30초",
+    "body": "이름 → 전공·경험 한 줄 → 강점 한 줄 → 지원 직무와의 연결. 길어지면 오히려 인상이 흐려집니다."
+   }
+  },
+  {
+   "day": 27,
+   "theme": "면접: 강점·약점",
+   "track": "면접",
+   "pattern": {
+    "form": "One of my strengths is ~",
+    "ko": "제 강점 중 하나는 ~입니다",
+    "note": "강점을 말한 뒤 반드시 근거 사례를 붙입니다."
+   },
+   "examples": [
+    {
+     "en": "One of my strengths is staying organized.",
+     "ko": "제 강점 중 하나는 체계적으로 정리하는 것입니다."
+    },
+    {
+     "en": "One of my strengths is working under pressure.",
+     "ko": "제 강점 중 하나는 압박 속에서도 일하는 것입니다."
+    },
+    {
+     "en": "One of my strengths is communication.",
+     "ko": "제 강점 중 하나는 소통입니다."
+    },
+    {
+     "en": "Something I'm working on is public speaking.",
+     "ko": "제가 보완 중인 것은 발표입니다."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "제 강점 중 하나는 꼼꼼함입니다.",
+     "en": "One of my strengths is attention to detail."
+    },
+    {
+     "ko": "제가 보완 중인 것은 영어입니다.",
+     "en": "Something I'm working on is my English."
+    },
+    {
+     "ko": "피드백을 잘 받아들입니다.",
+     "en": "I take feedback well."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What would you say is your biggest weakness?",
+     "ko": "본인의 가장 큰 약점은 무엇인가요?"
+    },
+    {
+     "who": "B",
+     "en": "Something I'm working on is public speaking. I used to get nervous presenting.",
+     "ko": "제가 보완 중인 것은 발표입니다. 예전엔 발표할 때 긴장했어요."
+    },
+    {
+     "who": "A",
+     "en": "How are you working on it?",
+     "ko": "어떻게 보완하고 있나요?"
+    },
+    {
+     "who": "B",
+     "en": "I joined a student club and now I present almost every month.",
+     "ko": "동아리에 들어가서 지금은 거의 매달 발표합니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "What's your biggest weakness?",
+     "ko": "가장 큰 약점은 무엇인가요?"
+    },
+    {
+     "en": "Something I'm working on is ~",
+     "ko": "제가 보완 중인 것은 ~입니다"
+    },
+    {
+     "en": "I used to ~, but now I ~",
+     "ko": "예전엔 ~했지만 지금은 ~합니다"
+    },
+    {
+     "en": "I take feedback well.",
+     "ko": "피드백을 잘 받아들입니다."
+    },
+    {
+     "en": "I'd say ~",
+     "ko": "~라고 말씀드리고 싶습니다"
+    }
+   ],
+   "tip": {
+    "title": "약점은 '개선 중'으로",
+    "body": "약점을 숨기거나 \"저는 너무 완벽주의라서\"처럼 말하면 감점입니다. 실제 약점 + 지금 하고 있는 노력을 함께 말하세요."
+   }
+  },
+  {
+   "day": 28,
+   "theme": "면접: 경험 말하기",
+   "track": "면접",
+   "pattern": {
+    "form": "What I did was ~",
+    "ko": "제가 한 일은 ~입니다",
+    "note": "경험을 설명할 때 행동을 분명히 드러내는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "What I did was reorganize the whole process.",
+     "ko": "제가 한 일은 전체 프로세스를 재정비한 것입니다."
+    },
+    {
+     "en": "What I did was talk to each team first.",
+     "ko": "제가 한 일은 먼저 각 팀과 이야기한 것입니다."
+    },
+    {
+     "en": "What I did was build a simple tracking sheet.",
+     "ko": "제가 한 일은 간단한 추적 시트를 만든 것입니다."
+    },
+    {
+     "en": "As a result, we saved about two hours a day.",
+     "ko": "그 결과 하루 두 시간 정도를 아꼈습니다."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "제가 한 일은 데이터를 다시 정리한 것입니다.",
+     "en": "What I did was clean up the data."
+    },
+    {
+     "ko": "그 결과 오류가 절반으로 줄었습니다.",
+     "en": "As a result, errors dropped by half."
+    },
+    {
+     "ko": "팀을 이끌었습니다.",
+     "en": "I led the team."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Tell me about a time you solved a problem.",
+     "ko": "문제를 해결했던 경험을 말해 주세요."
+    },
+    {
+     "who": "B",
+     "en": "In my internship, orders were often delayed.",
+     "ko": "인턴 때 주문이 자주 지연됐습니다."
+    },
+    {
+     "who": "A",
+     "en": "What did you do?",
+     "ko": "어떻게 하셨나요?"
+    },
+    {
+     "who": "B",
+     "en": "What I did was track where the delays happened. As a result, we cut delays by 30 percent.",
+     "ko": "제가 한 일은 지연이 어디서 생기는지 추적한 것입니다. 그 결과 지연을 30% 줄였습니다."
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Tell me about a time you ~",
+     "ko": "~했던 경험을 말해 주세요"
+    },
+    {
+     "en": "As a result, ~",
+     "ko": "그 결과 ~"
+    },
+    {
+     "en": "I was responsible for ~",
+     "ko": "제가 ~을 담당했습니다"
+    },
+    {
+     "en": "I worked with ~ to ~",
+     "ko": "~와 함께 ~했습니다"
+    },
+    {
+     "en": "It taught me ~",
+     "ko": "그 경험으로 ~을 배웠습니다"
+    }
+   ],
+   "tip": {
+    "title": "STAR로 말하세요",
+    "body": "상황(S) → 과제(T) → 행동(A) → 결과(R). 특히 결과는 숫자로 말하면 설득력이 확 올라갑니다."
+   }
+  },
+  {
+   "day": 29,
+   "theme": "면접: 지원 동기",
+   "track": "면접",
+   "pattern": {
+    "form": "What draws me to ~ is ~",
+    "ko": "제가 ~에 끌리는 점은 ~입니다",
+    "note": "지원 동기를 구체적으로 말하는 틀입니다."
+   },
+   "examples": [
+    {
+     "en": "What draws me to this role is the data side.",
+     "ko": "이 직무에 끌리는 점은 데이터 업무입니다."
+    },
+    {
+     "en": "What draws me to your company is the global network.",
+     "ko": "귀사에 끌리는 점은 글로벌 네트워크입니다."
+    },
+    {
+     "en": "What draws me to this team is how you work.",
+     "ko": "이 팀에 끌리는 점은 일하는 방식입니다."
+    },
+    {
+     "en": "I'd like to grow into a supply chain planner.",
+     "ko": "공급망 플래너로 성장하고 싶습니다."
+    }
+   ],
+   "drills": [
+    {
+     "ko": "이 직무에 끌리는 점은 현장 경험입니다.",
+     "en": "What draws me to this role is the hands-on experience."
+    },
+    {
+     "ko": "5년 뒤에는 전문가가 되고 싶습니다.",
+     "en": "In five years, I'd like to be an expert in this field."
+    },
+    {
+     "ko": "질문이 하나 있습니다.",
+     "en": "I do have a question."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Why do you want to work here?",
+     "ko": "왜 저희 회사에서 일하고 싶으신가요?"
+    },
+    {
+     "who": "B",
+     "en": "What draws me to your company is how you use data in logistics. I read about your control tower project.",
+     "ko": "귀사에 끌리는 점은 물류에 데이터를 쓰는 방식입니다. 컨트롤 타워 프로젝트에 대해 읽었습니다."
+    },
+    {
+     "who": "A",
+     "en": "Do you have any questions for us?",
+     "ko": "저희에게 질문 있으신가요?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. What does success look like in this role after a year?",
+     "ko": "네. 이 직무에서 1년 뒤 성공은 어떤 모습인가요?"
+    }
+   ],
+   "chunks": [
+    {
+     "en": "Why do you want to work here?",
+     "ko": "왜 저희 회사에서 일하고 싶으신가요?"
+    },
+    {
+     "en": "Do you have any questions for us?",
+     "ko": "질문 있으신가요?"
+    },
+    {
+     "en": "What does success look like in this role?",
+     "ko": "이 직무에서 성공은 어떤 모습인가요?"
+    },
+    {
+     "en": "I'm excited about ~",
+     "ko": "~이 정말 기대됩니다"
+    },
+    {
+     "en": "Thank you for your time.",
+     "ko": "시간 내주셔서 감사합니다."
+    }
+   ],
+   "tip": {
+    "title": "역질문은 반드시 준비",
+    "body": "\"No questions\"는 관심 없어 보입니다. 직무, 팀, 평가 기준에 대한 질문 2개는 항상 준비해 가세요."
+   }
+  },
+  {
+   "day": 30,
+   "theme": "네트워킹·커리어 스몰톡",
+   "track": "직장",
+   "pattern": {
+    "form": "How did you get into ~?",
+    "ko": "어떻게 ~ 일을 시작하게 되셨어요?",
+    "note": "상대의 이야기를 끌어내는 최고의 질문입니다."
+   },
+   "examples": [
+    {
+     "en": "How did you get into logistics?",
+     "ko": "어떻게 물류 일을 시작하게 되셨어요?"
+    },
+    {
+     "en": "How did you get into this field?",
+     "ko": "어떻게 이 분야에 들어오게 되셨어요?"
+    },
+    {
+     "en": "How did you end up here?",
+     "ko": "어떻게 여기까지 오셨어요?"
+    },
+    {
+     "en": "How long have you been with the company?",
+     "ko": "회사에 얼마나 계셨어요?"
+    }
+   ],
+   "drills": [
+    {
+     "ko": "어떻게 개발 일을 시작하셨어요?",
+     "en": "How did you get into development?"
+    },
+    {
+     "ko": "여기서 일하는 건 어떠세요?",
+     "en": "How do you like working here?"
+    },
+    {
+     "ko": "조언 하나 해 주실 수 있을까요?",
+     "en": "Could I ask for some advice?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "So, how did you get into supply chain?",
+     "ko": "그래서 어떻게 공급망 일을 시작하셨어요?"
+    },
+    {
+     "who": "B",
+     "en": "By accident, honestly. I started in a warehouse during college.",
+     "ko": "솔직히 우연이었어요. 대학 때 창고에서 시작했어요."
+    },
+    {
+     "who": "A",
+     "en": "That sounds like great hands-on experience.",
+     "ko": "현장 경험이 정말 좋았겠네요."
+    },
+    {
+     "who": "B",
+     "en": "It was. What about you? What are you looking to do?",
+     "ko": "그랬죠. 그쪽은요? 어떤 일을 하고 싶으세요?"
+    },
+    {
+     "who": "A",
+     "en": "I'm hoping to work in planning. Any advice for someone starting out?",
+     "ko": "계획 쪽에서 일하고 싶어요. 시작하는 사람에게 조언 있으실까요?"
+    }
+   ],
+   "chunks": [
+    {
+     "en": "How do you like working here?",
+     "ko": "여기서 일하는 건 어떠세요?"
+    },
+    {
+     "en": "Any advice for someone starting out?",
+     "ko": "시작하는 사람에게 조언 있으실까요?"
+    },
+    {
+     "en": "It was great meeting you.",
+     "ko": "만나서 반가웠습니다."
+    },
+    {
+     "en": "Let's keep in touch.",
+     "ko": "계속 연락해요."
+    },
+    {
+     "en": "Could I connect with you on LinkedIn?",
+     "ko": "링크드인에서 연결해도 될까요?"
+    }
+   ],
+   "tip": {
+    "title": "네트워킹은 듣는 게 먼저",
+    "body": "자기 얘기보다 \"How did you get into ~?\"로 상대 이야기를 끌어내면 훨씬 기억에 남습니다. 마지막엔 \"Let's keep in touch.\"로 마무리하세요."
+   }
+  }
+ ]
+}
