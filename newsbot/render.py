@@ -30,28 +30,49 @@ def source_label(sources: list[str]) -> str:
 # ── 카카오톡 ─────────────────────────────────────────────────
 
 def kakao_text(cfg: dict, now: datetime, stories: dict[str, list[Story]], terms: list[dict],
-               vocab: dict | None = None, bible: dict | None = None, talk: dict | None = None) -> str:
+               vocab: dict | None = None, bible: dict | None = None, talk: dict | None = None,
+               lamp: list[dict] | None = None) -> str:
+    """카톡 200자는 뉴스가 우선. 공부 코너는 맨 끝에 한 줄로 요약하고, 자리가 모자라면 그 줄부터 줄인다."""
     head = f"📰 {now.month}/{now.day}({WEEKDAYS[now.weekday()]}) {cfg['report']['title']}"
-    lines = []
+
+    # 카테고리별 대표 헤드라인 → 자리가 남으면 두 번째 헤드라인까지
+    first, second = [], []
     for cat in cfg["categories"]:
         items = stories.get(cat["id"]) or []
         if items:
-            lines.append(f"{cat['emoji']} {items[0].short}")
-    tail = ["📘 " + " · ".join(re.sub(r"\s*\(.*\)$", "", t["term"]) for t in terms)]
-    if vocab:
-        n_review = sum(len(r["lc"]) + len(r["rc"]) for r in vocab["reviews"])
-        tail.append(f"📝 토익 Day {vocab['day']} · LC {len(vocab['lc'])} · RC {len(vocab['rc'])}"
-                    + (f" · 복습 {n_review}" if n_review else ""))
-    if bible:
-        tail.append(f"📖 암송 Day {bible['day']} · {bible['lectureTitle']} {len(bible['verses'])}구절")
-    if talk:
-        tail.append(f"💬 회화 Day {talk['day']} · {talk['theme']}")
+            first.append(f"{cat['emoji']} {items[0].short}")
+        if len(items) > 1:
+            second.append(f"{cat['emoji']} {items[1].short}")
 
-    # 200자 안에 들어갈 때까지 뒤쪽 카테고리부터 줄인다 (용어·토익 줄은 유지)
-    while lines and len("\n".join([head, *lines, *tail])) > KAKAO_LIMIT:
-        lines.pop()
-    text = "\n".join([head, *lines, *tail])
-    return text[:KAKAO_LIMIT]
+    # 공부 코너는 "뭐가 왔는지"만 짧게
+    corners = []
+    if terms:
+        corners.append(f"📘 용어 {len(terms)}")
+    if vocab:
+        corners.append(f"📝 토익 D{vocab['day']}")
+    if bible:
+        corners.append(f"📖 암송 D{bible['day']}")
+    for t in (lamp or []):
+        corners.append(f"📖 {t['name'].replace(' 암송', '')} D{t['day']}")
+    if talk:
+        corners.append(f"💬 회화 D{talk['day']}")
+
+    def assemble(news: list[str], corner_parts: list[str]) -> str:
+        tail = [" · ".join(corner_parts)] if corner_parts else []
+        return "\n".join([head, *news, *tail])
+
+    news = list(first)
+    # 1) 코너 줄을 포함해 대표 헤드라인이 다 들어가는지
+    while news and len(assemble(news, corners)) > KAKAO_LIMIT:
+        if corners:
+            corners.pop()          # 뉴스보다 코너를 먼저 줄인다
+        else:
+            news.pop()
+    # 2) 남는 자리에 두 번째 헤드라인을 채운다
+    for extra in second:
+        if len(assemble(news + [extra], corners)) <= KAKAO_LIMIT:
+            news.append(extra)
+    return assemble(news, corners)[:KAKAO_LIMIT]
 
 
 # ── 웹 리포트 ────────────────────────────────────────────────
@@ -149,6 +170,11 @@ margin-bottom:8px;color:var(--ink);text-decoration:none}
 .card.dlg .ko{display:block;color:var(--sub);font-size:14px;margin:2px 0 0 20px}
 .card.tip{font-size:15px;line-height:1.7}
 .say{background:none;border:0;font-size:16px;cursor:pointer;padding:0 4px}
+.subtabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;scrollbar-width:none}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{flex:none;font:inherit;font-size:14px;font-weight:700;color:var(--sub);background:var(--chip);
+border:0;border-radius:999px;padding:8px 14px;cursor:pointer}
+.subtabs button.on{background:var(--accent);color:#fff}
 """
 
 HEAD = """<!doctype html><html lang="ko"><head><meta charset="utf-8">
@@ -236,6 +262,13 @@ SCRIPT = """<script>
     var nxt=cur+(dx<0?1:-1);if(nxt>=0&&nxt<ids.length)show(ids[nxt]);
   },{passive:true});
   document.addEventListener('click',function(e){
+    var sub=e.target.closest('[data-sub]');
+    if(sub){
+      var wrap=sub.closest('div').parentNode;
+      wrap.querySelectorAll('[data-sub]').forEach(function(b){b.classList.toggle('on',b===sub)});
+      wrap.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=(p.dataset.pane!==sub.dataset.sub)});
+      return;
+    }
     var say=e.target.closest('[data-say]');
     if(say){e.stopPropagation();if(window.speechSynthesis){var u=new SpeechSynthesisUtterance(say.dataset.say);
       u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}return}
@@ -249,23 +282,40 @@ SCRIPT = """<script>
 </script>"""
 
 
-def _bible_panel(b: dict, url: str = "") -> str:
+def _verse_cards(verses: list[dict]) -> str:
+    return "".join(
+        f'<article class="card v"><div class="top"><span class="ref">{escape(v["ref"])}</span>'
+        + (f'<span class="lv">{"★" * v.get("level", 0)}</span>' if v.get("level") else "")
+        + f'</div><p class="vt">{escape(v["text"])}</p></article>' for v in verses)
+
+
+def _lamp_section(t: dict) -> str:
+    """등불노트 한 갈래의 오늘 분량."""
+    pct = round(100 * (t["day"] - 1) / t["total_days"])
+    rnd = f" · {t['round']}회독" if t["round"] > 1 else ""
+    head = " / ".join(t["sections"])
+    return (f'<div class="prog"><b>Day {t["day"]} / {t["total_days"]} · {escape(t["name"])}</b>'
+            f'<div class="meta">{escape(head)}{rnd}</div>'
+            f'<div class="bar"><i style="width:{pct}%"></i></div></div>'
+            f'<section class="nw"><h2>📖 오늘의 암송 {len(t["verses"])}구절</h2>'
+            '<div class="tools"><button data-mask>구절 가리고 외우기</button></div>'
+            + _verse_cards(t["verses"]) + '</section>')
+
+
+def _bible_panel(b: dict, url: str = "", show_link: bool = True) -> str:
     """성경암송: 오늘 구절 + 대본 문답 (뜻 가리기 대신 '구절 가리고 외우기')."""
     pct = round(100 * (b["day"] - 1) / b["total_days"])
     rnd = f" · {b['round']}회독" if b["round"] > 1 else ""
     out = [f'<div class="prog"><b>Day {b["day"]} / {b["total_days"]} · 일차 {b["lecture"]} {escape(b["lectureTitle"])}</b>'
            f'<div class="meta">{escape(" / ".join(b["sections"]))}{rnd}</div>'
            f'<div class="bar"><i style="width:{pct}%"></i></div></div>']
-    if url:
+    if url and show_link:          # 하위 탭이 있으면 바깥에 링크가 따로 있으므로 생략
         out.append(f'<div class="links" style="margin:0 0 14px"><a href="{escape(url)}">'
                    '📖 일차별 전체 보기 · 🎯 암송 테스트 →</a></div>')
 
-    cards = "".join(
-        f'<article class="card v"><div class="top"><span class="ref">{escape(v["ref"])}</span>'
-        + (f'<span class="lv">{"★" * v["level"]}</span>' if v["level"] else "")
-        + f'</div><p class="vt">{escape(v["text"])}</p></article>' for v in b["verses"])
     out.append(f'<section class="nw"><h2>📖 오늘의 암송 {len(b["verses"])}구절</h2>'
-               '<div class="tools"><button data-mask>구절 가리고 외우기</button></div>' + cards + '</section>')
+               '<div class="tools"><button data-mask>구절 가리고 외우기</button></div>'
+               + _verse_cards(b["verses"]) + '</section>')
 
     if b.get("qa"):
         qa = "".join(f'<article class="card qa"><p class="q">Q. {escape(x["q"])}</p>'
@@ -275,6 +325,26 @@ def _bible_panel(b: dict, url: str = "") -> str:
         out.append('<section class="rv masked"><h2>💬 대본 문답 — 답을 떠올린 뒤 눌러서 확인</h2>'
                    '<div class="tools"><button data-mask>답 모두 보기</button></div>' + qa + '</section>')
     return "".join(out)
+
+
+def _memory_panel(bible: dict | None, lamp: list[dict], url: str = "") -> str:
+    """암송 탭: 사무엘학교 + 등불노트(전도·생활·교회)를 하위 탭으로 나눈다."""
+    parts = []
+    if bible:
+        parts.append(("samuel", "사무엘", _bible_panel(bible, url, show_link=False)))
+    for t in lamp:
+        parts.append((t["key"], t["name"].replace(" 암송", ""), _lamp_section(t)))
+    if not parts:
+        return ""
+    if len(parts) == 1:
+        return _bible_panel(bible, url) if bible else parts[0][2]
+    chips = "".join(f'<button data-sub="{k}"{" class=on" if i == 0 else ""}>{escape(n)}</button>'
+                    for i, (k, n, _) in enumerate(parts))
+    panes = "".join(f'<div class="subpane" data-pane="{k}"{"" if i == 0 else " hidden"}>{html}</div>'
+                    for i, (k, _, html) in enumerate(parts))
+    link = (f'<div class="links" style="margin:0 0 10px"><a href="{escape(url)}">'
+            '📖 전체 보기 · 🎯 암송 테스트 →</a></div>') if url else ""
+    return f'<div class="subtabs">{chips}</div>{link}{panes}'
 
 
 def _talk_panel(t: dict, url: str = "") -> str:
@@ -325,7 +395,7 @@ def _talk_panel(t: dict, url: str = "") -> str:
 def report_html(cfg: dict, now: datetime, stories: dict[str, list[Story]], terms: list[dict], stats: dict,
                 vocab: dict | None = None, archive_url: str = "archive.html", vocab_url: str = "",
                 bible: dict | None = None, talk: dict | None = None,
-                bible_url: str = "", talk_url: str = "") -> str:
+                bible_url: str = "", talk_url: str = "", lamp: list[dict] | None = None) -> str:
     """archive_url: 여러 사용자 모드에서는 /r/<slug>/archive 처럼 개인 주소를 넘긴다."""
     cats = [c for c in cfg["categories"] if stories.get(c["id"])]
     total = sum(len(stories[c["id"]]) for c in cats)
@@ -339,8 +409,10 @@ def report_html(cfg: dict, now: datetime, stories: dict[str, list[Story]], terms
     tabs = ['<button data-tab="news">📰 뉴스</button>']
     if vocab:
         tabs.append(f'<button data-tab="toeic">📝 토익 Day {vocab["day"]}</button>')
-    if bible:
-        tabs.append(f'<button data-tab="bible">📖 암송 Day {bible["day"]}</button>')
+    lamp = lamp or []
+    if bible or lamp:
+        day_label = bible["day"] if bible else lamp[0]["day"]
+        tabs.append(f'<button data-tab="bible">📖 암송 Day {day_label}</button>')
     if talk:
         tabs.append(f'<button data-tab="talk">💬 회화 Day {talk["day"]}</button>')
     if len(tabs) > 1:
@@ -372,8 +444,8 @@ def report_html(cfg: dict, now: datetime, stories: dict[str, list[Story]], terms
         f'<p>생성 {now:%Y-%m-%d %H:%M} KST</p></details></div>')
     if vocab:
         out.append(f'<div id="p-toeic" hidden>{_toeic_panel(vocab, vocab_url)}</div>')
-    if bible:
-        out.append(f'<div id="p-bible" hidden>{_bible_panel(bible, bible_url)}</div>')
+    if bible or lamp:
+        out.append(f'<div id="p-bible" hidden>{_memory_panel(bible, lamp, bible_url)}</div>')
     if talk:
         out.append(f'<div id="p-talk" hidden>{_talk_panel(talk, talk_url)}</div>')
     out.append(f'<div class="links"><a href="{escape(archive_url)}">지난 리포트 보기</a></div></div>'

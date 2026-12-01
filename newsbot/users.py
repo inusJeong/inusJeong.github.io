@@ -27,10 +27,12 @@ class User:
     persona: str
     toeic: bool
     bible: bool
+    lamp: list[str]          # 등불노트 갈래: jeondo / life / church
     talk: bool
     paused: bool
     word_day: int
     bible_day: int
+    lamp_day: int
     talk_day: int
     term_cursor: int
     last_sent: str | None
@@ -73,9 +75,10 @@ def fetch_users(history_days: int, today: date) -> list[User]:
             categories=prefs.get("categories") or ["current"], major=prefs.get("major") or "",
             keywords=prefs.get("keywords") or [], persona=prefs.get("persona") or "jobseeker",
             toeic=bool(prefs.get("toeic", True)), bible=bool(prefs.get("bible", False)),
+            lamp=prefs.get("lamp") or [],
             talk=bool(prefs.get("talk", False)), paused=bool(prefs.get("paused", False)),
             word_day=prog.get("word_day") or 0, bible_day=prog.get("bible_day") or 0,
-            talk_day=prog.get("talk_day") or 0,
+            lamp_day=prog.get("lamp_day") or 0, talk_day=prog.get("talk_day") or 0,
             term_cursor=prog.get("term_cursor") or 0, last_sent=prog.get("last_sent"),
         ))
 
@@ -102,11 +105,12 @@ def save_report(user_id: str, day: date, html: str, titles: list[str], sent: boo
 
 
 def save_progress(user_id: str, word_day: int, term_cursor: int, last_sent: date,
-                  bible_day: int = 0, talk_day: int = 0) -> None:
+                  bible_day: int = 0, talk_day: int = 0, lamp_day: int = 0) -> None:
     requests.post(
         _url("progress"), headers={**_headers(), "Prefer": "resolution=merge-duplicates"},
         json={"user_id": user_id, "word_day": word_day, "term_cursor": term_cursor,
-              "bible_day": bible_day, "talk_day": talk_day, "last_sent": last_sent.isoformat()},
+              "bible_day": bible_day, "talk_day": talk_day, "lamp_day": lamp_day,
+              "last_sent": last_sent.isoformat()},
         timeout=TIMEOUT).raise_for_status()
 
 

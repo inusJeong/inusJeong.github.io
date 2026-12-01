@@ -57,9 +57,11 @@ def build_for(user: User, cfg: dict, clusters: list[Cluster], now: datetime) -> 
     if user.toeic:
         words, next_word_day = vocab.todays_vocab(user.word_day)
     bible = extra.todays_bible(user.bible_day) if user.bible else None
+    lamp = extra.todays_lamp(user.lamp_day, user.lamp) if user.lamp else []
     talk = extra.todays_talk(user.talk_day) if user.talk else None
     nxt = {"term_cursor": next_cursor, "word_day": next_word_day,
            "bible_day": user.bible_day + (1 if user.bible else 0),
+           "lamp_day": user.lamp_day + (1 if user.lamp else 0),
            "talk_day": user.talk_day + (1 if user.talk else 0)}
 
     stats = {"articles": 0, "clusters": len(clusters),
@@ -67,13 +69,14 @@ def build_for(user: User, cfg: dict, clusters: list[Cluster], now: datetime) -> 
              "errors": [f"요약: {error}"] if error else [], "sources": []}
     html = report_html(cfg, now, by_cat, terms, stats, words,
                        archive_url=f"/r/{user.slug}/archive", vocab_url=f"/w/{user.slug}",
-                       bible=bible, talk=talk,
+                       bible=bible, talk=talk, lamp=lamp,
                        bible_url=f"/b/{user.slug}", talk_url=f"/t/{user.slug}")
-    text = kakao_text(cfg, now, by_cat, terms, words, bible, talk)
+    text = kakao_text(cfg, now, by_cat, terms, words, bible, talk, lamp)
     return html, text, [s.lead_title for s in stories], nxt
 
 
-def run_all(cfg: dict, force: bool = False) -> None:
+def run_all(cfg: dict, force: bool = False, only: str = "") -> None:
+    """only: 특정 구독자에게만 보낸다 (slug 또는 닉네임 일부)."""
     now = datetime.now(cfg["tz"])
     today = now.date()
     site = env("SITE_URL").rstrip("/")
@@ -81,6 +84,11 @@ def run_all(cfg: dict, force: bool = False) -> None:
         raise SystemExit("SITE_URL(가입·리포트 사이트 주소)이 필요합니다")
 
     people = users_mod.fetch_users(cfg["report"]["history_days"], today)
+    if only:
+        people = [u for u in people if only == u.slug or only in (u.nickname or "")]
+        if not people:
+            raise SystemExit(f"'{only}'에 해당하는 구독자를 찾지 못했습니다")
+        print(f"[0] 대상 지정: {', '.join(u.label for u in people)}", flush=True)
     paused = [u for u in people if u.paused]
     todo = [u for u in people if not u.paused and (force or u.last_sent != today.isoformat())]
     print(f"[1] 구독자 {len(people)}명 중 오늘 보낼 사람 {len(todo)}명"
@@ -114,7 +122,7 @@ def run_all(cfg: dict, force: bool = False) -> None:
                 users_mod.save_refresh_token(u.id, new_token)
             users_mod.save_report(u.id, today, html, titles, sent=True)
             users_mod.save_progress(u.id, nxt["word_day"], nxt["term_cursor"], today,
-                                    nxt["bible_day"], nxt["talk_day"])
+                                    nxt["bible_day"], nxt["talk_day"], nxt["lamp_day"])
             ok += 1
             print(f"  ✅ {u.label}: 이슈 {len(titles)}개 발송", flush=True)
         except Exception as exc:
